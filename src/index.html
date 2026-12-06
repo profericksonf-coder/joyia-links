@@ -1,250 +1,807 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Joyia Box 3D · 3D Printed Christmas Decor</title>
-<meta name="description" content="3D printed Christmas decor from Joyia Box 3D: knit-look figurines, nativity scenes, faith plaques and glowing tea light holders. Free US shipping. Also on Etsy.">
-<meta name="theme-color" content="#6E1631">
-<meta name="robots" content="index,follow">
-<link rel="canonical" href="https://joyiabox3d.com/">
-<meta property="og:title" content="Joyia Box 3D · 3D Printed Christmas Decor">
-<meta property="og:description" content="Knit-look figurines, nativity scenes and faith decor. Free US shipping.">
-<meta property="og:image" content="https://joyiabox3d.com/img/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:url" content="https://joyiabox3d.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Joyia Box 3D">
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joyia Box 3D | Made with love, layer by layer</title>
+<meta name="description" content="Personalized 3D printed gifts and decor, made one layer at a time. Free US shipping, made to order, gift-ready packaging.">
+<link rel="canonical" href="https://joyiabox3d.com/"><meta property="og:url" content="https://joyiabox3d.com/"><meta property="og:type" content="website">
+<meta property="og:title" content="Joyia Box 3D | Made with love, layer by layer">
+<meta property="og:description" content="Personalized 3D printed gifts and decor, made one layer at a time. Free US shipping, made to order, gift-ready packaging.">
+<meta property="og:image" content="https://joyiabox3d.com/media/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="media/marca/logo-128.png" type="image/png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Joyia Box 3D · 3D Printed Christmas Decor">
-<meta name="twitter:description" content="Knit-look figurines, nativity scenes and faith decor. Free US shipping.">
-<meta name="twitter:image" content="https://joyiabox3d.com/img/og.jpg">
-<link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<script>
+/* classes de estado + carregador do GSAP (plano B: ?nogsap=1 pula; ?nogsap=fail simula CDN fora do ar) */
+(function(){
+  var d = document.documentElement, q = new URLSearchParams(location.search);
+  d.className = d.className.replace('no-js','js');
+  if (new Date() >= new Date(2026,11,11)) d.classList.add('xmas-off');   /* recado de Natal some a partir de 11/12 */
+  var rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (rm) d.classList.add('reduce');
+  var ng = q.get('nogsap'), anim = !rm && (!ng || ng === 'fail');
+  if (anim) d.classList.add('anim');
+  window.__gs = new Promise(function(res){
+    if (!anim) { res(false); return; }
+    var base = ng === 'fail' ? 'https://cdnjs.invalid/' : 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/';
+    var n = 0, bad = false;
+    ['gsap.min.js','ScrollTrigger.min.js'].forEach(function(f){
+      var s = document.createElement('script'); s.src = base + f; s.async = false;
+      s.onload = s.onerror = function(e){ if (e && e.type === 'error') bad = true; if (++n === 2) res(!bad && !!window.gsap && !!window.ScrollTrigger); };
+      document.head.appendChild(s);
+    });
+    setTimeout(function(){ res(false); }, 10000);
+  });
+})();
+</script>
 <style>
-:root{--rose:#C8325F;--rose2:#DC4C76;--rose3:#9C2248;--wine:#6E1631;--gold:#F59E0B;--ink:#2B2126;--cream:#FFF5EA}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Nunito,system-ui,sans-serif;background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased}
-.wrap{max-width:560px;margin:0 auto;padding:0 16px 32px}
-header{background:linear-gradient(180deg,var(--wine),var(--rose3));color:var(--cream);text-align:center;padding:28px 16px 22px;border-radius:0 0 28px 28px}
-header img{width:88px;height:88px;border-radius:50%;background:var(--cream);box-shadow:0 4px 14px rgba(0,0,0,.25)}
-h1{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:30px;margin-top:10px;letter-spacing:.2px}
-.tag{font-size:15px;opacity:.92;margin-top:2px}
-.ship{display:inline-block;margin-top:14px;background:var(--gold);color:var(--ink);font-weight:800;font-size:13px;padding:8px 14px;border-radius:999px;line-height:1.35;max-width:340px}
-.links{display:flex;flex-direction:column;gap:8px;margin:14px auto 0;max-width:300px}
-.ig,.etsy{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--cream);color:var(--wine);font-weight:800;text-decoration:none;padding:12px 18px;border-radius:14px;font-size:16px}
-.ig svg,.etsy svg{width:20px;height:20px}
-nav{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}
-nav a{flex:0 0 auto;text-decoration:none;color:var(--wine);border:2px solid var(--rose2);padding:7px 14px;border-radius:999px;font-weight:800;font-size:14px;background:#fff}
-h2{font-family:Fraunces,Georgia,serif;color:var(--wine);font-size:24px;margin:26px 0 12px}
-.badge{display:inline-block;align-self:flex-start;background:var(--rose);color:#fff;font-weight:800;font-size:12px;letter-spacing:.6px;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:8px}
-.featured{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 6px 22px rgba(110,22,49,.18);border:3px solid var(--gold);margin-top:18px}
-.featured img{width:100%;height:auto;display:block;aspect-ratio:4/5;object-fit:contain;object-position:50% 50%;background:#1d1417}
-.featured .info{padding:16px}
-.featured h3{font-size:24px}
-.featured .price{font-size:28px}
-.featured .buy{font-size:18px;padding:14px 26px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 3px 12px rgba(110,22,49,.12);display:flex;flex-direction:column}
-.card img{width:100%;height:auto;display:block;aspect-ratio:4/5;object-fit:contain;object-position:50% 50%;background:#1d1417}
-#sets .card img{aspect-ratio:1/1}
-.info{padding:10px 12px 12px;display:flex;flex-direction:column;flex:1}
-h3{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:17px;line-height:1.2;color:var(--ink)}
-.sub{font-size:13px;color:#6b5a61;margin-top:3px;flex:1}
-.row{display:flex;flex-direction:column;gap:8px;margin-top:10px}
-.featured .row{flex-direction:row;align-items:center;justify-content:space-between}
-.price{font-weight:800;color:var(--rose3);font-size:19px}
-.buy{display:block;text-align:center;background:var(--rose);color:#fff;text-decoration:none;font-weight:800;font-size:15px;padding:11px 12px;border-radius:12px;min-height:44px}
-.buy:active{background:var(--rose3)}
-.card.wide{grid-column:1/-1}
-.card.wide img{aspect-ratio:4/5}
-.card.wide .row{flex-direction:row;gap:10px}
-.card.wide .buy{flex:1}
-.sub a,.note a{color:var(--rose3);font-weight:700}
-.note{font-size:13px;color:#6b5a61;margin:-4px 0 12px}
-footer{text-align:center;margin-top:34px;padding:22px 16px;background:var(--wine);color:var(--cream);border-radius:22px}
-footer p{font-family:Fraunces,Georgia,serif;font-size:20px}
-footer a{display:inline-block;margin:12px 6px 0;background:var(--cream);color:var(--wine);font-weight:800;text-decoration:none;padding:11px 18px;border-radius:12px}
-footer small{display:block;margin-top:14px;opacity:.75;font-size:12px}
+@font-face{font-family:"Fraunces";src:url("media/fonts/Fraunces.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Nunito";src:url("media/fonts/Nunito.ttf") format("truetype");font-weight:200 1000;font-display:swap}
 
-.kit img{aspect-ratio:4/3;object-fit:cover}
-.kit .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
-.kit .thumbs img{border-radius:8px;aspect-ratio:4/3;object-fit:cover}
-.kit details{margin-top:12px;font-size:14px;color:#4a3a41}
-.kit summary{cursor:pointer;font-weight:800;color:var(--wine)}
-.kit ul{margin:8px 0 0 18px;line-height:1.45}
-.kit .fine{font-size:12px;color:#6b5a61;margin-top:10px}
-.models img{aspect-ratio:4/3;object-fit:cover}
-.models .thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:12px}
-.models .thumbs a{text-align:center;text-decoration:none;color:var(--ink);font-size:11px;font-weight:800;line-height:1.25}
-.models .thumbs img{border-radius:8px;aspect-ratio:4/3;object-fit:cover;margin-bottom:4px}
-.xmas{background:#1f6b3a;color:#fff;text-align:center;font-weight:800;font-size:14px;padding:10px 14px;line-height:1.35}
-</style></head>
+:root{
+  --rosa:#C8325F; --rosa-esc:#A02048; --ouro:#F59E0B;
+  --creme:#FFF6EC; --creme-2:#F7E9DC; --tinta:#341E24;
+  --serif:"Fraunces",Georgia,serif; --sans:"Nunito",system-ui,sans-serif;
+  --bw:min(30vw,40vh);
+  --gut:clamp(20px,5vw,72px);
+}
+@media (max-width:700px){:root{--bw:min(64vw,34vh)}}
+@media (min-width:1100px){:root{--bw:min(28vw,40vh)}}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;-webkit-text-size-adjust:100%}
+body{overflow-x:clip;background:var(--creme);color:var(--tinta);font-family:var(--sans);font-size:1.0625rem;line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* barra fixa */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;
+  height:58px;padding:0 var(--gut);background:rgba(255,246,236,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(52,30,36,.08)}
+.top img{height:42px;width:auto}
+.top a.etsy{font-weight:800;font-size:.9rem;text-decoration:none;color:var(--rosa-esc);padding:8px 14px;border-radius:99px;border:1.5px solid var(--rosa-esc)}
+.top a.etsy:hover{background:var(--rosa-esc);color:var(--creme)}
+
+/* ====== A CAIXA (render no estilo do logo: corpo + tampa recortados) ====== */
+.stage{position:relative;height:100vh;height:100svh;width:100%;overflow:hidden}
+.box{position:absolute;left:50%;bottom:clamp(20px,5vh,56px);width:var(--bw);height:calc(var(--bw)*.803);margin-left:calc(var(--bw)/-2)}
+.box img.layer{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;user-select:none}
+.back{z-index:1}
+.front{z-index:3;clip-path:polygon(0 17%,90% 15.5%,100% 3%,100% 100%,0 100%)}
+.lid{position:absolute;z-index:4;left:-3%;width:106%;bottom:calc(100% - var(--bw)*.215);transform-origin:50% 80%;
+  filter:drop-shadow(0 14px 14px rgba(52,30,36,.22))}
+.lid img{display:block;width:100%;height:auto}
+/* a caixa FECHADA igual à logo: entra por cima quando a tampa assenta */
+.box img.whole{position:absolute;z-index:5;left:-.2%;width:106%;height:auto;bottom:0;opacity:0;pointer-events:none;user-select:none}
+.box img.whole.open{left:-2.5%;width:103%}   /* a logo oficial (tampa entreaberta) */
+.cards{position:absolute;z-index:2;left:0;right:0;bottom:0;height:0}
+.card{position:absolute;left:50%;bottom:calc(var(--bw)*.16);width:calc(var(--bw)*.52);margin-left:calc(var(--bw)*-.26);
+  padding:calc(var(--bw)*.022);background:#fff;border-radius:6px;transform-origin:50% 130%;
+  box-shadow:0 12px 26px -10px rgba(52,30,36,.45)}
+.card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.shadow{position:absolute;z-index:0;left:4%;right:2%;bottom:-2%;height:9%;border-radius:50%;background:rgba(52,30,36,.25);filter:blur(12px)}
+
+/* ====== A IMPRESSORA (abertura: vídeo real da impressão, controlado pelo scroll quadro a quadro) ====== */
+.chamber{position:absolute;z-index:5;inset:0;overflow:hidden;background:#1d1216;pointer-events:none;transform-origin:50% 62%}
+.chamber canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.chamber::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,18,22,.82) 0%,rgba(29,18,22,.55) 30%,rgba(29,18,22,0) 52%),radial-gradient(ellipse at 50% 70%,rgba(29,18,22,0) 35%,rgba(29,18,22,.55) 100%)}
+.print-copy{position:absolute;z-index:6;left:0;right:0;top:calc(58px + clamp(22px,6vh,64px));text-align:center;padding:0 var(--gut);color:var(--creme);pointer-events:none}
+.print-copy .eyebrow{color:#F4B8C8}
+.print-copy h2{margin-top:.45em;font-size:clamp(2rem,5.4vw,4.6rem);color:var(--creme);text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.print-copy h2 em{font-style:normal;color:#F48BA8}
+.counter{margin-top:1.1em;display:inline-flex;gap:.6em;align-items:center;font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  font-variant-numeric:tabular-nums;color:var(--ouro);background:rgba(29,18,22,.55);border:1px solid rgba(245,158,11,.35);border-radius:99px;padding:.5em 1.1em}
+.counter i{width:.55em;height:.55em;border-radius:50%;background:var(--ouro);box-shadow:0 0 10px var(--ouro)}
+.head{position:absolute;z-index:7;left:0;top:0;width:calc(var(--bw)*.34);pointer-events:none;will-change:transform;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
+.head img{display:block;width:100%;height:auto}
+.hotline{position:absolute;z-index:6;left:0;top:0;height:3px;border-radius:3px;pointer-events:none;opacity:0;will-change:transform;
+  background:linear-gradient(90deg,rgba(255,120,150,0),#FFB3C6 20%,#fff 50%,#FFB3C6 80%,rgba(255,120,150,0));box-shadow:0 0 12px 3px rgba(255,90,130,.7)}
+.bodywrap{position:absolute;inset:0}
+
+/* ====== HEROI (css) ====== */
+#hero{background:var(--creme)}
+.hero-copy{position:absolute;z-index:4;left:0;right:0;top:calc(58px + clamp(18px,4.5vh,52px));text-align:center;padding:0 var(--gut);pointer-events:none;transform-origin:50% 0}
+.eyebrow{font-weight:800;text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;color:var(--rosa-esc)}
+.slogan{font-family:var(--serif);font-weight:560;font-size:clamp(2.3rem,min(6.6vw,11vh),6.1rem);line-height:1.02;letter-spacing:-.02em;margin-top:.5em;color:var(--tinta);
+  font-variation-settings:"opsz" 144}
+.slogan .l{display:block}
+.slogan .w{display:inline-block;white-space:nowrap}
+.slogan .c{display:inline-block;will-change:transform,opacity}
+.slogan em{font-style:normal;color:var(--rosa)}
+.support{margin:.9em auto 0;max-width:30ch;font-size:clamp(.95rem,1.5vw,1.15rem);color:rgba(52,30,36,.8)}
+.hint{position:absolute;z-index:4;left:50%;bottom:calc(clamp(20px,5vh,56px) + var(--bw)*.8 + 1.3 * var(--bw)*.0 + 14px);transform:translateX(-50%);font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--rosa-esc);display:none}
+
+/* ====== PERSONALIZADOS ====== */
+.sec{padding:clamp(80px,14vh,170px) var(--gut)}
+h2{font-family:var(--serif);font-weight:560;font-size:clamp(2.1rem,5.2vw,4.4rem);line-height:1.05;letter-spacing:-.02em;font-variation-settings:"opsz" 144}
+h2 em{font-style:normal;color:var(--rosa)}
+.name-sec{background:var(--creme)}
+.name-sec .lead{max-width:16ch}
+.flips{margin-top:clamp(40px,7vh,84px);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,28px);perspective:1400px}
+@media (max-width:820px){.flips{grid-template-columns:repeat(2,1fr)}}
+.flip{position:relative;aspect-ratio:3/4;transform-style:preserve-3d;will-change:transform}
+.face{position:absolute;inset:0;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(14px,2vw,26px)}
+.face.f{color:var(--creme);
+  background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 6px),linear-gradient(160deg,var(--rosa),var(--rosa-esc));
+  box-shadow:0 22px 34px -18px rgba(160,32,72,.7)}
+.face.f i{position:absolute;top:clamp(14px,2vw,24px);left:clamp(14px,2vw,26px);width:clamp(44px,5vw,64px);padding:6px;border-radius:12px;background:var(--creme)}.face.f i img{width:100%;height:auto}
+.face.f h3{font-family:var(--serif);font-weight:600;font-size:clamp(1.3rem,2.4vw,2.1rem);line-height:1.05;font-variation-settings:"opsz" 144}
+.face.b{transform:rotateY(180deg);background:var(--creme-2);border:2px solid var(--rosa);color:var(--tinta);justify-content:center;
+  box-shadow:0 22px 34px -18px rgba(52,30,36,.35)}
+.face.b p{font-family:var(--serif);font-weight:500;font-size:clamp(1.05rem,1.8vw,1.5rem);line-height:1.2;font-variation-settings:"opsz" 72}
+.face.b small{display:block;margin-top:.8em;font-family:var(--sans);font-weight:800;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rosa-esc)}
+
+/* ====== PROCESSO ====== */
+.proc{background:var(--creme-2)}
+.steps{margin-top:clamp(40px,8vh,90px);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,5vw,80px)}
+@media (max-width:820px){.steps{grid-template-columns:1fr;gap:56px}}
+.step .n{font-family:var(--serif);font-weight:800;font-size:clamp(7rem,15vw,13rem);line-height:.8;color:var(--rosa);transform-origin:0 100%;
+  font-variation-settings:"opsz" 144;will-change:transform,opacity}
+.step .bar{margin:22px 0 18px;height:14px;border-radius:4px;transform-origin:0 50%;
+  background:repeating-linear-gradient(0deg,var(--rosa-esc) 0 2px,transparent 2px 4px);opacity:.75}
+.step h3{font-family:var(--serif);font-weight:600;font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.1;font-variation-settings:"opsz" 72}
+.step p{margin-top:.5em;max-width:28ch;color:rgba(52,30,36,.85)}
+
+/* ====== GALERIA ====== */
+.gal{background:var(--creme);overflow:clip}
+.cols{display:flex;gap:clamp(10px,1.6vw,24px);margin-top:clamp(36px,6vh,72px);align-items:flex-start}
+.col{flex:1;display:flex;flex-direction:column;gap:clamp(10px,1.6vw,24px);will-change:transform}
+.col figure{border-radius:14px;overflow:hidden;background:var(--creme-2);box-shadow:0 14px 24px -14px rgba(52,30,36,.45)}
+.col img{width:100%;height:100%;object-fit:cover}
+.gal{padding-bottom:clamp(30px,6vh,70px)}
+.gal .pad{height:0}
+
+/* ====== CONFIANCA ====== */
+.trust{background:var(--rosa);color:var(--creme);overflow:hidden;padding:clamp(26px,5vh,48px) 0;white-space:nowrap}
+.trust .run{display:inline-flex;will-change:transform}
+.trust span{font-family:var(--serif);font-weight:560;font-size:clamp(1.5rem,3.4vw,2.8rem);padding:0 .6em;display:inline-flex;align-items:center;gap:1.2em;font-variation-settings:"opsz" 72}
+.trust span::after{content:"";width:.5em;height:.5em;border-radius:50%;background:var(--ouro);display:block}
+
+/* ====== FECHA ====== */
+#close{background:var(--creme-2)}
+.close-copy{position:absolute;z-index:4;left:0;right:0;top:calc(58px + clamp(24px,7vh,80px));text-align:center;padding:0 var(--gut)}
+.close-copy h2{font-size:clamp(2.2rem,6vw,5.4rem)}
+.close-copy .c{display:inline-block}
+.close-copy .w{display:inline-block;white-space:nowrap}
+
+.cta{background:var(--rosa-esc);color:var(--creme);text-align:center;padding:clamp(70px,12vh,140px) var(--gut) 40px}
+.cta p.big{font-family:var(--serif);font-weight:500;font-size:clamp(1.3rem,2.6vw,2rem);max-width:24ch;margin:0 auto;line-height:1.2;font-variation-settings:"opsz" 72}
+.btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:34px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;font-size:1.05rem;padding:16px 30px;border-radius:99px;transition:transform .2s,background .2s,color .2s}
+.btn.p{background:var(--creme);color:var(--rosa-esc)}
+.btn.p:hover{background:var(--ouro);color:var(--tinta);transform:translateY(-2px)}
+.btn.s{border:2px solid var(--creme);color:var(--creme)}
+.btn.s:hover{background:var(--creme);color:var(--rosa-esc);transform:translateY(-2px)}
+footer{margin-top:clamp(60px,10vh,110px);font-size:.85rem;opacity:.85}
+
+@media (prefers-reduced-motion:reduce){
+  .btn{transition:none}
+}
+
+/* ====== LOJA (produtos e botões Buy now do site no ar) ====== */
+.shop{background:var(--creme);padding:clamp(60px,10vh,110px) var(--gut) clamp(50px,8vh,90px);--rose:#C8325F;--rose2:#DC4C76;--rose3:#9C2248;--wine:#6E1631}
+.shop .wrap{max-width:1120px;margin:0 auto}
+.shop .head2{text-align:center}
+.shop .head2 h2{font-size:clamp(2.1rem,5vw,4rem);margin:0}
+.shop .xmas{display:inline-block;margin-top:18px;background:#1f6b3a;color:#fff;font-weight:800;font-size:.9rem;padding:9px 16px;border-radius:99px;line-height:1.35}
+.shop nav{display:flex;gap:8px;overflow-x:auto;padding:22px 0 6px;scrollbar-width:none;justify-content:flex-start}
+@media (min-width:900px){.shop nav{justify-content:center;flex-wrap:wrap}}
+.shop nav a{flex:0 0 auto;text-decoration:none;color:var(--rosa-esc);border:2px solid var(--rosa);padding:7px 14px;border-radius:99px;font-weight:800;font-size:.88rem;background:#fff}
+.shop nav a:hover{background:var(--rosa);color:#fff}
+.shop section{scroll-margin-top:70px}
+.shop h2{font-size:clamp(1.6rem,3vw,2.4rem);margin:clamp(34px,6vh,60px) 0 14px;color:var(--tinta)}
+.shop h3{font-family:var(--serif);font-weight:600;font-size:1.05rem;line-height:1.2;color:var(--tinta)}
+.shop .note{font-size:.88rem;color:#6b5a61;margin:-4px 0 14px;max-width:70ch}
+.shop .note a,.shop .sub a{color:var(--rosa-esc);font-weight:700}
+.shop .badge{display:inline-block;align-self:flex-start;background:var(--rosa);color:#fff;font-weight:800;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:99px;margin-bottom:8px}
+.shop .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (min-width:760px){.shop .grid{grid-template-columns:repeat(3,1fr);gap:18px}}
+@media (min-width:1050px){.shop .grid{grid-template-columns:repeat(4,1fr)}}
+.shop .card{position:static;left:auto;bottom:auto;width:auto;margin:0;padding:0;transform:none;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 24px -14px rgba(52,30,36,.45);display:flex;flex-direction:column}
+.shop .card img{border-radius:0;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#1d1417}
+.shop #sets .card img{aspect-ratio:1/1}
+.shop .info{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
+.shop .sub{font-size:.82rem;color:#6b5a61;margin-top:4px;flex:1;line-height:1.4}
+.shop .row{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.shop .price{font-weight:800;color:var(--rosa-esc);font-size:1.2rem}
+.shop .buy{display:block;text-align:center;background:var(--rosa);color:#fff;text-decoration:none;font-weight:800;font-size:.95rem;padding:11px 12px;border-radius:12px;min-height:44px;transition:background .2s}
+.shop .buy:hover{background:var(--rosa-esc)}
+.shop .card.wide{grid-column:1/-1}
+.shop .card.wide .row{flex-direction:row;gap:10px}
+.shop .card.wide .buy{flex:1}
+.shop .featured{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 14px 30px -16px rgba(160,32,72,.55);border:3px solid var(--ouro);margin-top:22px;display:grid}
+.shop .featured img{width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#1d1417}
+.shop .featured .info{padding:18px 20px 20px;justify-content:center}
+.shop .featured h3{font-size:clamp(1.4rem,2.6vw,2rem)}
+.shop .featured .sub{flex:0;font-size:.95rem}
+.shop .featured .row{flex-direction:row;align-items:center;justify-content:space-between;margin-top:18px}
+.shop .featured .price{font-size:1.7rem}
+.shop .featured .buy{font-size:1.05rem;padding:14px 26px}
+@media (min-width:760px){.shop .featured{grid-template-columns:1fr 1fr}.shop .featured img{height:100%}}
+.shop .kit img{aspect-ratio:4/3;object-fit:cover}
+.shop .kit .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.shop .kit .thumbs img{border-radius:8px;aspect-ratio:4/3;object-fit:cover}
+.shop .kit details{margin-top:12px;font-size:.88rem;color:#4a3a41}
+.shop .kit summary{cursor:pointer;font-weight:800;color:var(--rosa-esc)}
+.shop .kit ul{margin:8px 0 0 18px;line-height:1.45}
+.shop .kit .fine{font-size:.75rem;color:#6b5a61;margin-top:10px}
+.shop .models img{aspect-ratio:4/3;object-fit:cover}
+.shop .models .thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:12px}
+.shop .models .thumbs a{text-align:center;text-decoration:none;color:var(--tinta);font-size:.7rem;font-weight:800;line-height:1.25}
+.shop .models .thumbs img{border-radius:8px;aspect-ratio:4/3;object-fit:cover;margin-bottom:4px}
+.shop .secure{margin-top:28px;text-align:center;font-size:.8rem;color:#6b5a61}
+.top nav.tl{display:flex;gap:8px;align-items:center}
+.top a.shopbtn{font-weight:800;font-size:.9rem;text-decoration:none;color:var(--creme);background:var(--rosa);padding:9.5px 16px;border-radius:99px}
+.top a.shopbtn:hover{background:var(--rosa-esc)}
+
+
+/* ====== v11: reparo (peso, plano B, primeira tela, shop, celular) ====== */
+.top{background:var(--creme);backdrop-filter:none;-webkit-backdrop-filter:none}
+.top nav.tl{display:flex;gap:6px;align-items:center}
+.top nav.tl a{font-weight:800;font-size:.9rem;text-decoration:none;white-space:nowrap}
+.top a.custom{color:var(--rosa-esc);padding:8px 10px}
+.top a.custom:hover{text-decoration:underline}
+.top a.etsy{display:inline-block;padding:7px 12px}
+@media (max-width:480px){.top a.etsy .x{display:none}.top nav.tl{gap:2px}.top a.shopbtn{padding:8px 14px}}
+.eyebrow{font-size:.8125rem}
+.counter{font-size:.8125rem}
+.face.b small{font-size:.8125rem}
+.shop .badge{font-size:.8125rem;border-radius:12px}
+.shop .kit .fine{font-size:.8125rem}
+.shop .models .thumbs a{font-size:.8125rem}
+.shop .secure{font-size:.875rem}
+.shop .note,.shop nav a{font-size:.9rem}
+html{scroll-padding-top:62px}
+
+/* abertura: capa + chamada */
+.chamber{background:#1d1216}
+.chamber .cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+@media (max-aspect-ratio:1/1){.chamber .cover{object-position:50% 62%}}
+.chamber canvas{z-index:1}
+.chamber::after{z-index:2;background:linear-gradient(180deg,rgba(29,18,22,.82) 0%,rgba(29,18,22,.55) 30%,rgba(29,18,22,0) 52%),linear-gradient(0deg,rgba(29,18,22,.92) 0,rgba(29,18,22,.7) 260px,rgba(29,18,22,0) 440px),radial-gradient(ellipse at 50% 70%,rgba(29,18,22,0) 35%,rgba(29,18,22,.55) 100%)}
+.herolead{text-align:center}
+.lead-line{font-family:var(--serif);font-weight:500;font-size:clamp(1.1rem,1.9vw,1.5rem);line-height:1.25;max-width:34ch;margin:0 auto;font-variation-settings:"opsz" 72}
+.trust-badge{display:inline-block;margin-top:.9em;padding:.45em 1.1em;border-radius:99px;font-weight:800;font-size:.8125rem;letter-spacing:.03em;line-height:1.35}
+.lead-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:16px}
+.herolead .btn{padding:13px 26px;font-size:1rem;text-align:center}
+@media (max-width:480px){.lead-btns{flex-direction:column;align-items:center}.herolead .btn{width:min(100%,320px)}}
+.static-box{display:none;margin:0 auto;width:min(58vw,280px)}
+.static-box img{width:100%;height:auto}
+.skip{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:60;background:var(--creme);color:var(--rosa-esc);
+  font-weight:800;font-size:.9375rem;text-decoration:none;padding:10px 20px;border-radius:99px;border:2px solid var(--rosa-esc);box-shadow:0 8px 20px -8px rgba(0,0,0,.5);
+  transition:opacity .25s,visibility .25s;white-space:nowrap}
+.skip:hover{background:var(--rosa-esc);color:var(--creme)}
+.skip.gone{opacity:0;visibility:hidden;pointer-events:none}
+
+/* modo animado (.anim): layout fixo da abertura */
+.anim .hero-copy{opacity:0;visibility:hidden}
+.anim .herolead{position:absolute;z-index:8;left:0;right:0;bottom:calc(66px + env(safe-area-inset-bottom));padding:0 var(--gut);color:var(--creme)}
+.anim .lead-line{text-shadow:0 2px 18px rgba(0,0,0,.5)}
+.anim .trust-badge{background:rgba(29,18,22,.6);border:1px solid rgba(245,158,11,.5);color:#FBD38D}
+
+/* plano B / movimento reduzido (sem .anim): tudo estatico e visivel */
+html:not(.anim) .chamber,html:not(.anim) .print-copy,html:not(.anim) [data-box],html:not(.anim) .skip,html:not(.anim) .lead-line{display:none}
+html:not(.anim) .stage{height:auto;overflow:visible}
+html:not(.anim) #hero{padding:calc(58px + clamp(26px,6vh,56px)) var(--gut) 8px;text-align:center}
+html:not(.anim) .hero-copy{position:relative;top:auto;left:auto;right:auto;padding:0;pointer-events:auto}
+html:not(.anim) .herolead{position:relative;color:var(--tinta);margin-top:22px}
+html:not(.anim) .trust-badge{background:var(--creme-2);border:1px solid rgba(160,32,72,.35);color:var(--rosa-esc)}
+html:not(.anim) .herolead .btn.p{background:var(--rosa);color:#fff}
+html:not(.anim) .herolead .btn.p:hover{background:var(--rosa-esc);color:#fff}
+html:not(.anim) .herolead .btn.s{border-color:var(--rosa-esc);color:var(--rosa-esc)}
+html:not(.anim) .herolead .btn.s:hover{background:var(--rosa-esc);color:var(--creme)}
+html:not(.anim) .static-box{display:block;margin-top:34px}
+html:not(.anim) #close{padding:70px var(--gut) 10px;text-align:center}
+html:not(.anim) .close-copy{position:relative;top:auto;padding:0}
+html:not(.anim) .flips{perspective:none}
+html:not(.anim) .flip{aspect-ratio:auto;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;box-shadow:0 18px 30px -18px rgba(52,30,36,.5)}
+html:not(.anim) .face{position:relative;inset:auto;border-radius:0;backface-visibility:visible;-webkit-backface-visibility:visible}
+html:not(.anim) .face.f{min-height:150px;box-shadow:none}
+html:not(.anim) .face.b{transform:none;border:0;flex:1;box-shadow:none}
+html:not(.anim) .trust{white-space:normal;text-align:center}
+html:not(.anim) .trust .run{display:flex;flex-wrap:wrap;justify-content:center;transform:none!important}
+html:not(.anim) .trust span[aria-hidden]{display:none}
+html:not(.anim) .col{transform:none!important}
+
+/* personalizados = links */
+a.flip{display:block;color:inherit;text-decoration:none}
+a.flip:focus-visible{outline:3px solid var(--ouro);outline-offset:4px}
+.face.b small::after{content:" \2192"}
+
+/* favoritos (index) e pagina shop */
+.shop .fav .sub{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;flex:0 1 auto;margin-bottom:auto}
+.shop .fav .row{margin-top:auto;padding-top:12px}
+.shop .fav .info{justify-content:flex-start}
+.seeall{margin-top:30px;text-align:center}
+.btn.rose{background:var(--rosa);color:#fff}
+.btn.rose:hover{background:var(--rosa-esc);transform:translateY(-2px)}
+.xmas-off .xmas,.xmas-off .s-xmas,html:not(.xmas-off) .s-ever{display:none}
+.etsy-link{margin-top:22px;font-size:.9375rem}.etsy-link a{color:var(--creme);opacity:.85;text-underline-offset:3px}.etsy-link a:hover{opacity:1}
+h1.pg{font-family:var(--serif);font-weight:560;font-size:clamp(2.1rem,5vw,4rem);line-height:1.05;letter-spacing:-.02em;font-variation-settings:"opsz" 144}
+h1.pg em{font-style:normal;color:var(--rosa)}
+.shop.page{padding-top:calc(58px + clamp(30px,6vh,60px))}
+.shop #shop-intro{max-width:46ch;margin:14px auto 0;color:#6b5a61;font-size:1rem}
+.navwrap{position:relative}
+.navwrap::after{content:"";position:absolute;top:0;right:0;bottom:0;width:44px;pointer-events:none;background:linear-gradient(90deg,rgba(255,246,236,0),var(--creme) 85%);transition:opacity .2s}
+.navwrap.end::after{opacity:0}
+@media (min-width:900px){.navwrap::after{display:none}}
+
+/* rodape de verdade */
+footer.site{margin:0;opacity:1;background:var(--tinta);color:var(--creme);padding:clamp(40px,7vh,70px) var(--gut) 30px;font-size:.9375rem}
+footer.site .cols2{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(24px,5vw,72px);max-width:1120px;margin:0 auto}
+@media (max-width:760px){footer.site .cols2{grid-template-columns:1fr}}
+footer.site h2{font-family:var(--serif);font-weight:600;font-size:1.3rem;margin:0 0 .5em;color:var(--creme);letter-spacing:0}
+footer.site .where{margin:0 0 .8em;color:rgba(255,246,236,.88)}
+footer.site ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px}
+footer.site a{color:#F4B8C8;font-weight:700}
+footer.site a:hover{color:#fff}
+footer.site #returns p{max-width:60ch;color:rgba(255,246,236,.88)}
+footer.site .fine2{max-width:1120px;margin:30px auto 0;padding-top:18px;border-top:1px solid rgba(255,246,236,.18);display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;color:rgba(255,246,236,.8);font-size:.875rem}
+#returns{scroll-margin-top:70px}
+</style>
+</head>
 <body>
-<div class="xmas">🎄 Order by Dec 10 for Christmas delivery · Free US shipping</div>
-<header>
-  <img src="img/logo.png" alt="Joyia Box 3D logo" width="88" height="88">
-  <h1>Joyia Box 3D</h1>
-  <p class="tag">3D printed Christmas decor, made layer by layer</p>
-  <span class="ship">Free US shipping</span>
-  <div class="links">
-    <a class="etsy" href="https://www.etsy.com/shop/JoyiaBox3D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.2 7.1h5.4v1.7H7.2v2.2h3.2v1.7H7.2v3.4h3.5v1.7H5.2V7.1zm8.6 0h1.7l2 5.3 2-5.3h1.7v10.7h-1.9V11l-1.8 4.7h-1.3L13.7 11v6.8h-1.9V7.1z"/></svg>Shop on Etsy</a>
-    <a class="ig" href="https://www.instagram.com/joyiabox3d/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@joyiabox3d on Instagram</a>
-  </div>
+<header class="top">
+  <a href="#hero" aria-label="Joyia Box 3D, home"><img src="media/marca/logo-128.png" alt="Joyia Box 3D" width="41" height="42"></a>
+  <nav class="tl" aria-label="Main"><a class="shopbtn" href="shop.html">Shop</a><a class="custom" href="#custom-sec">Custom</a></nav>
 </header>
-<main class="wrap">
-  <nav><a href="#trio">Knit Trio</a><a href="#elf">Elf Kit</a><a href="#sets">Sets</a><a href="#build">Build Your Set</a><a href="#nativity">Nativity & Faith</a><a href="#knit">Knit look</a><a href="#decor">Decor</a></nav>
-  <section id="trio">
-  <article class="featured">
-    <img src="img/kit_trio.webp" alt="Knit Christmas Trio – Santa, Gingerbread and Penguin, 3D printed" width="640" height="800">
-    <div class="info"><span class="badge">★ Featured</span><h3>Knit Christmas Trio – Pick Any 3</h3><p class="sub">Tray included · Choose your 3 knit friends at checkout</p>
-    <div class="row"><span class="price">$39.99</span><a class="buy" href="https://buy.stripe.com/28E5kwaEW0oQ16Tba45EY0T" target="_blank" rel="noopener">Buy now</a></div></div>
-  </article></section>
-  <section id="elf">
-  <article class="featured kit">
-    <img src="img/kit_elfo_1.webp" alt="Elf Props Kit – 3D printed elf accessories: sleigh, mini toilet, ring light, skateboard and more" width="960" height="720">
-    <div class="info"><span class="badge">New · 15 nights of elf fun</span><h3>Elf Props Kit – 15 Scenes</h3><p class="sub">3D printed props for your Christmas elf: sleigh, mini toilet, ring light, skateboard, swing, "I'm watching you" sign and more. Free US shipping included.</p>
-    <div class="thumbs"><a href="img/kit_elfo_2.webp" target="_blank" rel="noopener"><img src="img/kit_elfo_2.webp" alt="Real photo of the elf props kit, unedited" loading="lazy" width="960" height="720"></a><a href="img/kit_elfo_3.webp" target="_blank" rel="noopener"><img src="img/kit_elfo_3.webp" alt="Elf mini toilet scene" loading="lazy" width="960" height="720"></a><a href="img/kit_elfo_4.webp" target="_blank" rel="noopener"><img src="img/kit_elfo_4.webp" alt="Elf ring light scene" loading="lazy" width="960" height="720"></a><a href="img/kit_elfo_5.webp" target="_blank" rel="noopener"><img src="img/kit_elfo_5.webp" alt="Elf I'm watching you sign scene" loading="lazy" width="960" height="720"></a></div>
-    <details><summary>What's included (15 scenes)</summary><ul><li>"I'm watching you / So be good!" sign with a hole for his face</li><li>Sleigh</li><li>Mini toilet with red lid (+ a tiny poop 💩)</li><li>Candy cane skateboard</li><li>Swing</li><li>Ring light with tripod and phone</li><li>Stand microphone</li><li>Cookie dumbbell</li><li>Baker set: cookie tray, mixing bowl with spoon, rolling pin</li><li>Breakfast cereal bowl with spoon</li><li>Hot cocoa mug with whipped cream</li><li>Popcorn bucket</li><li>"Elf Rules" book</li><li>Suitcase</li><li>Mailbox with a little letter</li></ul>
-    <p class="fine">Made to fit 10–12 in elf dolls (elf not included). Lightweight, durable plastic, reusable every year. Colors may vary slightly from the photos. Decorative props, not toys. Small parts: not for children under 3. Some photos are AI illustrations of scene ideas; the props are our real 3D printed designs (the first thumbnail is a real, unedited photo).</p></details>
-    <div class="row"><span class="price">$54.90</span><a class="buy" href="https://buy.stripe.com/4gM28kaEWb3u02P4LG5EY0Q" target="_blank" rel="noopener">Buy now</a></div></div>
-  </article></section>
-  <section id="sets"><h2>Ready-made Sets</h2><p class="note">Real photos of our sets, already put together. Fixed price per set.</p>
-  <div class="grid"><article class="card">
-  <img src="img/set_trio.webp" alt="Santa + Gingerbread + Penguin on tray – real photo of the assembled set" loading="lazy" width="640" height="640">
-  <div class="info"><h3>Santa + Gingerbread + Penguin on tray</h3><p class="sub">Knit Christmas Trio · tray included. Pick any 3 knit friends at checkout.</p>
-  <div class="row"><span class="price">$39.99</span><a class="buy" href="https://buy.stripe.com/28E5kwaEW0oQ16Tba45EY0T" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/set_helives.webp" alt="He Lives Plaque (crown of thorns) + Mini Jesus – real photo of the assembled set" loading="lazy" width="640" height="640">
+
+<main>
+<!-- HEROI: a impressora imprime a caixa (quadros do video real, ~60) -->
+<section id="hero" class="stage" aria-label="Joyia Box 3D">
+  <div class="chamber" id="chamber" aria-hidden="true">
+    <picture>
+      <source media="(max-aspect-ratio:1/1)" srcset="media/frames-hd/m/f001.webp">
+      <img class="cover" id="cover" src="media/frames-hd/d/f001.webp" alt="" width="1920" height="1080" fetchpriority="high" decoding="async">
+    </picture>
+    <canvas id="printCanvas"></canvas>
+  </div>
+  <div class="print-copy" id="printCopy">
+    <p class="eyebrow">Joyia Box 3D</p>
+    <h2>Every gift starts<br>as <em>one thin line.</em></h2>
+    <p class="counter" aria-hidden="true"><i></i><span id="layerNum">Layer 0 of 240</span></p>
+  </div>
+  <div class="hero-copy">
+    <p class="eyebrow">Joyia Box 3D</p>
+    <h1 class="slogan" id="slogan" aria-label="Made with love, layer by layer." data-text="Made with love,|layer by layer.">Made with love,<br>layer by layer.</h1>
+    <p class="support" id="support"><span class="s-xmas">Christmas &amp; faith decor, made layer by layer.</span><span class="s-ever">Personalized 3D printed gifts and decor, made one layer at a time.</span></p>
+  </div>
+  <div class="herolead" id="lead">
+    <p class="lead-line"><span class="s-xmas">Christmas &amp; faith decor, made layer by layer.</span><span class="s-ever">Personalized 3D printed gifts and decor, made one layer at a time.</span></p>
+    <p class="trust-badge"><span class="s-xmas">Order by Dec 10 for Christmas delivery &middot; Free US shipping</span><span class="s-ever">Free US shipping &middot; Made to order &middot; Made in Texas</span></p>
+    <div class="lead-btns">
+      <a class="btn p" href="shop.html"><span class="s-xmas">Shop now</span><span class="s-ever">Shop the collection</span></a>
+      <a class="btn s" href="https://ig.me/m/joyiabox3d" target="_blank" rel="noopener">Request a custom piece</a>
+    </div>
+  </div>
+  <div class="static-box"><picture><source srcset="media/caixa/aberta.avif" type="image/avif"><img src="media/caixa/aberta.png" alt="" width="590" height="640"></picture></div>
+  <div class="box" data-box></div>
+</section>
+<a class="skip" id="skip" href="#shop">Skip intro &darr;</a>
+
+<!-- FAVORITOS: 4 produtos (catalogo completo em shop.html) -->
+<section class="shop" id="shop" aria-label="Shop our favorites">
+<div class="wrap">
+<div class="head2"><h2>Shop our <em>favorites</em></h2>
+<p class="xmas">🎄 Order by Dec 10 for Christmas delivery · Free US shipping</p></div>
+<div class="grid fav" style="margin-top:26px">
+<article class="card">
+  <img src="https://joyiabox3d.com/img/kit_trio.webp" alt="Knit Christmas Trio – Santa, Gingerbread and Penguin, 3D printed" loading="lazy" width="640" height="800">
+  <div class="info"><span class="badge">★ Featured</span><h3>Knit Christmas Trio – Pick Any 3</h3><p class="sub">Tray included · Choose your 3 knit friends at checkout</p>
+  <div class="row"><span class="price">$34.99</span><a class="buy" href="https://buy.stripe.com/9B6fZaeVc1sU7vh6TO5EY0U" target="_blank" rel="noopener">Buy now</a></div></div>
+</article>
+<article class="card">
+  <img src="https://joyiabox3d.com/img/kit_elfo_1.webp" alt="Elf Props Kit – 3D printed elf accessories: sleigh, mini toilet, ring light, skateboard and more" loading="lazy" width="960" height="720">
+  <div class="info"><span class="badge">New · 15 nights of elf fun</span><h3>Elf Props Kit – 15 Scenes</h3><p class="sub">3D printed props for your Christmas elf: sleigh, mini toilet, ring light, skateboard, swing, "I'm watching you" sign and more. Free US shipping included.</p>
+  <div class="row"><span class="price">$54.90</span><a class="buy" href="https://buy.stripe.com/4gM28kaEWb3u02P4LG5EY0Q" target="_blank" rel="noopener">Buy now</a></div></div>
+</article>
+<article class="card">
+  <img src="img/set_helives_en.webp" alt="He Lives Plaque (crown of thorns) + Mini Jesus – real photo of the assembled set" loading="lazy" width="640" height="640">
   <div class="info"><h3>He Lives Plaque (crown of thorns) + Mini Jesus</h3><p class="sub">He Lives Set, ready to gift.</p>
   <div class="row"><span class="price">$32.99</span><a class="buy" href="https://buy.stripe.com/5kQdR27sK4F6g1Nemg5EY0g" target="_blank" rel="noopener">Buy now</a></div></div>
-</article></div></section>
-  <section id="build"><h2>Build Your Set</h2><p class="note">Pick 2 or 3 from: Mini Jesus, He Lives Plaque, Holy Family Nativity, Nativity Stable Lamp, Open Book Nativity Lamp, Japandi Christmas Tree, or Christmas Angel. Choose your picks at checkout. Tray not included. Smaller pieces? See <a href="#small">Small Pieces Set</a>.</p>
-  <div class="grid"><article class="card">
-  <img src="img/kit_build_v2.webp" alt="Build Your Set – Pick 2 – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Nativity and Faith Decor Set – Pick 2</h3><p class="sub">Any 2 pieces from the list above</p>
-  <div class="row"><span class="price">$32.99</span><a class="buy" href="https://buy.stripe.com/28EcMY14m8Vm4j55PK5EY0y" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/kit_build_v2.webp" alt="Build Your Set – Pick 3 – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Nativity and Faith Decor Set – Pick 3</h3><p class="sub">Any 3 pieces from the list above</p>
+</article>
+<article class="card">
+  <img src="https://joyiabox3d.com/img/kit_build_v2.webp" alt="Build Your Set – Pick 3 – 3D printed Christmas decor" loading="lazy" width="640" height="800">
+  <div class="info"><h3>Nativity and Faith Decor Set – Pick 3</h3><p class="sub">Any 3 pieces from our Nativity &amp; Faith collection. Choose your picks at checkout.</p>
   <div class="row"><span class="price">$49.99</span><a class="buy" href="https://buy.stripe.com/6oU8wI7sK2wY8zlemg5EY0z" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card wide" id="small">
-  <img src="img/small_kit_v2.webp" alt="Christmas Tiered Tray Decor Set – Merry Christmas Sign, Pink Knit Christmas Tree, Gift Box, Christmas House and Ribbed Tea Light Holder" loading="lazy" width="840" height="1050">
-  <div class="info"><h3>Christmas Tiered Tray Decor Set – Pick 2 or 3</h3><p class="sub">Choose from: Pink Knit Christmas Tree, Merry Christmas Sign, Gift Box Decor, Christmas House Tea Light Holder, Ribbed Tea Light Holder, or one knit friend. Max 1 knit friend per set. Want 3 knit friends? Get the <a href="#trio">Knit Christmas Trio</a>, tray included. Tray not included in this set. Choose your picks at checkout. Free US shipping.</p>
-  <div class="row"><a class="buy" href="https://buy.stripe.com/9B6fZaaEW7Ri6rd4LG5EY0A" target="_blank" rel="noopener">Pick 2 · $24.99</a><a class="buy" href="https://buy.stripe.com/00wdR2bJ02wY16T0vq5EY0B" target="_blank" rel="noopener">Pick 3 · $34.99</a></div></div>
-</article></div></section>
-  <section id="nativity"><h2>Nativity & Faith</h2><div class="grid"><article class="card">
-  <img src="img/holyfam.webp" alt="Holy Family Nativity – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Holy Family Nativity</h3><p class="sub">White Holy Family with manger</p>
-  <div class="row"><span class="price">$23.99</span><a class="buy" href="https://buy.stripe.com/5kQ9AMfZg1sU7vh91W5EY0F" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/holyfam_wood.webp" alt="Holy Family Nativity Figurine, wood look – 3D printed Christmas decor" loading="lazy" width="560" height="700">
-  <div class="info"><h3>Holy Family Nativity (Wood Look)</h3><p class="sub">Mary, Joseph and baby Jesus</p>
-  <div class="row"><span class="price">$23.99</span><a class="buy" href="https://buy.stripe.com/8x214g7sKb3u8zl3HC5EY0N" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/minimal.webp" alt="Minimalist Nativity – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Minimalist Nativity</h3><p class="sub">Joseph, Mary & baby Jesus</p>
-  <div class="row"><span class="price">$23.99</span><a class="buy" href="https://buy.stripe.com/5kQ4gsdR8dbC02Pdic5EY0G" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/stable.webp" alt="Nativity Stable Lamp – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Nativity Stable Lamp</h3><p class="sub">LED tea light included</p>
-  <div class="row"><span class="price">$23.99</span><a class="buy" href="https://buy.stripe.com/4gM14gfZg4F67vh1zu5EY0j" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/angel.webp" alt="Christmas Angel Tea Light Holder – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Christmas Angel Tea Light Holder</h3><p class="sub">LED tea light included</p>
-  <div class="row"><span class="price">$23.99</span><a class="buy" href="https://buy.stripe.com/14AdR2cN4dbC8zl3HC5EY0d" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card wide models" id="jesus">
-  <img src="img/jesus_models.webp" alt="Mini Jesus – four models sitting on a monitor: Sacred Heart, Good Shepherd, Red Sash and Heart in Hand" loading="lazy" width="960" height="717">
-  <div class="info"><h3>Mini Jesus</h3><p class="sub">Choose your model at checkout: Classic, Sacred Heart, Good Shepherd, Red Sash, or Heart in Hand. For your shelf or monitor. Size: Mini Jesus about 2.49 in (6.3 cm) tall · rocking chair about 3.07 in (7.8 cm) tall.</p>
-  <div class="thumbs"><a href="img/jesus.webp" target="_blank" rel="noopener"><img src="img/jesus.webp" alt="Classic Mini Jesus" loading="lazy" width="560" height="700"><span>Classic</span></a><a href="img/jesus_sacred.webp" target="_blank" rel="noopener"><img src="img/jesus_sacred.webp" alt="Sacred Heart Mini Jesus" loading="lazy" width="960" height="717"><span>Sacred Heart</span></a><a href="img/jesus_shepherd.webp" target="_blank" rel="noopener"><img src="img/jesus_shepherd.webp" alt="Good Shepherd Mini Jesus" loading="lazy" width="960" height="717"><span>Good Shepherd</span></a><a href="img/jesus_sash.webp" target="_blank" rel="noopener"><img src="img/jesus_sash.webp" alt="Red Sash Mini Jesus" loading="lazy" width="960" height="717"><span>Red Sash</span></a><a href="img/jesus_heart.webp" target="_blank" rel="noopener"><img src="img/jesus_heart.webp" alt="Heart in Hand Mini Jesus" loading="lazy" width="960" height="717"><span>Heart in Hand</span></a></div>
-  <div class="row"><span class="price">$19.99</span><a class="buy" href="https://buy.stripe.com/3cI7sEcN48VmbLx5PK5EY07" target="_blank" rel="noopener">Buy now</a><a class="buy" href="https://buy.stripe.com/4gM3cocN44F64j5emg5EY08" target="_blank" rel="noopener">+ Chair · $24.99</a></div></div>
-</article><article class="card">
-  <img src="img/kit_helives.webp" alt="He Lives Set – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>He Lives Set</h3><p class="sub">Plaque + Mini Jesus</p>
-  <div class="row"><span class="price">$32.99</span><a class="buy" href="https://buy.stripe.com/5kQdR27sK4F6g1Nemg5EY0g" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/he_lives_en_45.webp" alt="He Lives Plaque (English) – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>He Lives Plaque</h3><p class="sub">Crown of thorns · Mini Jesus sold separately</p>
-  <div class="row"><span class="price">$19.99</span><a class="buy" href="https://buy.stripe.com/dRm7sEdR8dbCg1N7XS5EY0t" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/book_nativity_45.webp" alt="Open Book Nativity Lamp – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Open Book Nativity Lamp</h3><p class="sub">Glows with LED light</p>
-  <div class="row"><span class="price">$23.99</span><a class="buy" href="https://buy.stripe.com/3cIcMY9ASb3u2aXemg5EY0u" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/he_is_risen_45.webp" alt="He Is Risen Empty Tomb – 3D printed Easter and faith decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>He Is Risen Empty Tomb</h3><p class="sub">Empty tomb with cross</p>
-  <div class="row"><span class="price">$19.99</span><a class="buy" href="https://buy.stripe.com/bJefZa6oG7Ri16T3HC5EY0R" target="_blank" rel="noopener">Buy now</a></div></div>
-</article></div></section>
-  <section id="knit"><h2>Knit look</h2><p class="note">Any knit friend on its own: $16.99. Or get 3 in the Knit Christmas Trio, tray included, for $39.99.</p><div class="grid"><article class="card">
-  <img src="img/knit_santa.webp" alt="Knit Santa – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Knit Santa</h3><p class="sub">Sold on its own · or 3 in the Trio ($39.99, tray included)</p>
-  <div class="row"><span class="price">$16.99</span><a class="buy" href="https://buy.stripe.com/14AdR23cu1sU9Dpce85EY0C" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/knit_gingerbread.webp" alt="Knit Gingerbread – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Knit Gingerbread</h3><p class="sub">Sold on its own · or 3 in the Trio ($39.99, tray included)</p>
-  <div class="row"><span class="price">$16.99</span><a class="buy" href="https://buy.stripe.com/14AdR23cu1sU9Dpce85EY0C" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/knit_penguin.webp" alt="Knit Penguin – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Knit Penguin</h3><p class="sub">Sold on its own · or 3 in the Trio ($39.99, tray included)</p>
-  <div class="row"><span class="price">$16.99</span><a class="buy" href="https://buy.stripe.com/14AdR23cu1sU9Dpce85EY0C" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/knit_polarbear.webp" alt="Knit Polar Bear – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Knit Polar Bear</h3><p class="sub">Sold on its own · or 3 in the Trio ($39.99, tray included)</p>
-  <div class="row"><span class="price">$16.99</span><a class="buy" href="https://buy.stripe.com/14AdR23cu1sU9Dpce85EY0C" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/knit_snowman.webp" alt="Knit Snowman – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Knit Snowman</h3><p class="sub">Sold on its own · or 3 in the Trio ($39.99, tray included)</p>
-  <div class="row"><span class="price">$16.99</span><a class="buy" href="https://buy.stripe.com/14AdR23cu1sU9Dpce85EY0C" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/tree.webp" alt="Japandi Christmas Tree – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Japandi Ribbed Christmas Tree</h3><p class="sub">Ribbed tree with a gold star</p>
-  <div class="row"><span class="price">$23.99</span><a class="buy" href="https://buy.stripe.com/cNi8wI9AS3B22aX91W5EY0I" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/deer.webp" alt="Ribbed Reindeer Figurine – 3D printed Christmas decor" loading="lazy" width="560" height="700">
-  <div class="info"><h3>Ribbed Reindeer Figurine</h3><p class="sub">Green ribbed finish</p>
-  <div class="row"><span class="price">$23.99</span><a class="buy" href="https://buy.stripe.com/8x228k9ASefGg1Nemg5EY0H" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/pink_santa_45.webp" alt="Pink Knit Santa – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Pink Knit Santa</h3><p class="sub">Sold on its own</p>
-  <div class="row"><span class="price">$16.99</span><a class="buy" href="https://buy.stripe.com/4gMfZa14m7RicPBemg5EY0D" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/pink_tree_45.webp" alt="Pink Knit Christmas Tree – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Pink Knit-Look Christmas Tree</h3><p class="sub">With a gold star</p>
-  <div class="row"><span class="price">$17.99</span><a class="buy" href="https://buy.stripe.com/dRmaEQ5kCdbC16Tguo5EY0m" target="_blank" rel="noopener">Buy now</a></div></div>
-</article></div></section>
-  <section id="decor"><h2>Decor</h2><div class="grid"><article class="card">
-  <img src="img/house.webp" alt="Christmas House Tea Light Holder – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Christmas House Tea Light Holder</h3><p class="sub">LED tea light included</p>
-  <div class="row"><span class="price">$17.99</span><a class="buy" href="https://buy.stripe.com/4gM3cocN44F6g1Nfqk5EY0S" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/tray.webp" alt="Japandi Ribbed Tray – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Japandi Ribbed Oval Tray</h3><p class="sub">Style your Christmas pieces</p>
-  <div class="row"><span class="price">$17.99</span><a class="buy" href="https://buy.stripe.com/eVq7sEdR85Jag1Nce85EY0J" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/merry_sign_45.webp" alt="Merry Christmas Sign – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Merry Christmas Script Sign</h3><p class="sub">Red script sign</p>
-  <div class="row"><span class="price">$17.99</span><a class="buy" href="https://buy.stripe.com/8x24gs7sK4F6cPB91W5EY0p" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/feliz_natal_45.webp" alt="Merry Christmas Snowflake Sign (Feliz Natal) – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Merry Christmas Snowflake Sign (Feliz Natal)</h3><p class="sub">“Merry Christmas” in Portuguese</p>
-  <div class="row"><span class="price">$17.99</span><a class="buy" href="https://buy.stripe.com/cNiaEQ3cu0oQ9Dp7XS5EY0n" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/gift_box_45.webp" alt="Gift Box Outline Decor – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Christmas Gift Box Decor Set of 2</h3><p class="sub">Open gift box silhouette</p>
-  <div class="row"><span class="price">$17.99</span><a class="buy" href="https://buy.stripe.com/4gM6oAeVc6Ne5n94LG5EY0o" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/tealight_45.webp" alt="Ribbed Tea Light Holder – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Ribbed Tea Light Holder</h3><p class="sub">Fits a standard tea light</p>
-  <div class="row"><span class="price">$16.99</span><a class="buy" href="https://buy.stripe.com/8x25kwfZg1sU02Pfqk5EY0E" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/stocking_holder.webp" alt="Christmas Stocking Holder – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Christmas Stocking Holder</h3><p class="sub">Santa, snowman, gingerbread or tree. Fillable weighted base: open the bottom and add rice or beans so it holds heavier stockings or even candles.</p>
-  <div class="row"><span class="price">$24.99</span><a class="buy" href="https://buy.stripe.com/9B67sE9ASb3u8zla605EY0O" target="_blank" rel="noopener">Buy now</a></div></div>
-</article><article class="card">
-  <img src="img/santa_reindeer_tealight.webp" alt="Santa and Reindeer Tea Light Holder – 3D printed Christmas decor" loading="lazy" width="640" height="800">
-  <div class="info"><h3>Santa and Reindeer Tea Light Holder</h3><p class="sub">LED tea lights only</p>
-  <div class="row"><span class="price">$23.99</span><a class="buy" href="https://buy.stripe.com/dRmbIU3cu8VmbLxguo5EY0P" target="_blank" rel="noopener">Buy now</a></div></div>
-</article></div></section>
-  <section id="returns"><h2>Returns</h2><p class="note">We accept returns within 14 days of delivery. Items must be unused and in original condition. Message us on Instagram to start a return. If an item arrives damaged or we made a mistake, send a photo and we will replace it or refund you.</p></section>
-  <footer><p>Shop Joyia Box 3D</p><a href="https://www.etsy.com/shop/JoyiaBox3D" target="_blank" rel="noopener">Visit our Etsy shop</a><a href="https://ig.me/m/joyiabox3d" target="_blank" rel="noopener">Message us on Instagram</a><small>Secure checkout by Stripe · Ships within the US only · Returns accepted within 14 days of delivery</small></footer>
-</main></body></html>
+</article>
+</div>
+<p class="seeall"><a class="btn rose" href="shop.html">See all products</a></p>
+</div>
+</section>
+
+<!-- PERSONALIZADOS -->
+<section class="sec name-sec" id="custom-sec">
+  <h2 class="lead">Your name. Your story. <em>Printed in 3D.</em></h2>
+  <div class="flips">
+    <a class="flip" href="https://ig.me/m/joyiabox3d" target="_blank" rel="noopener"><div class="face f"><i><picture><source srcset="media/caixa/fechada-160.avif" type="image/avif"><img src="media/caixa/fechada-160.png" alt="" width="159" height="160"></picture></i><h3>Name plaques</h3></div><div class="face b"><p>Choose a design and make it yours with a name.</p><small>Request yours</small></div></a>
+    <a class="flip" href="https://ig.me/m/joyiabox3d" target="_blank" rel="noopener"><div class="face f"><i><picture><source srcset="media/caixa/fechada-160.avif" type="image/avif"><img src="media/caixa/fechada-160.png" alt="" width="159" height="160"></picture></i><h3>Keepsake boxes</h3></div><div class="face b"><p>Choose a design and add a date or a short message.</p><small>Request yours</small></div></a>
+    <a class="flip" href="https://ig.me/m/joyiabox3d" target="_blank" rel="noopener"><div class="face f"><i><picture><source srcset="media/caixa/fechada-160.avif" type="image/avif"><img src="media/caixa/fechada-160.png" alt="" width="159" height="160"></picture></i><h3>Family signs</h3></div><div class="face b"><p>Choose a design and add your family's names.</p><small>Request yours</small></div></a>
+    <a class="flip" href="https://ig.me/m/joyiabox3d" target="_blank" rel="noopener"><div class="face f"><i><picture><source srcset="media/caixa/fechada-160.avif" type="image/avif"><img src="media/caixa/fechada-160.png" alt="" width="159" height="160"></picture></i><h3>Custom gifts</h3></div><div class="face b"><p>Choose a design and make it yours with a name, a date or a short message.</p><small>Request yours</small></div></a>
+  </div>
+</section>
+
+<!-- PROCESSO -->
+<section class="sec proc">
+  <h2>How it comes to life</h2>
+  <div class="steps">
+    <div class="step"><div class="n" data-n="1">1</div><div class="bar"></div><h3>Choose your piece</h3><p>Browse our designs and find the one you love.</p></div>
+    <div class="step"><div class="n" data-n="2">2</div><div class="bar"></div><h3>Pick a design, add your name or date</h3><p>A name, a date or a short message.</p></div>
+    <div class="step"><div class="n" data-n="3">3</div><div class="bar"></div><h3>We print it layer by layer</h3><p>And ship it to your door.</p></div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="sec gal">
+  <h2>Some of our <em>favorites</em></h2>
+  <div class="cols" id="cols"></div>
+  <div class="pad"></div>
+</section>
+
+<!-- CONFIANCA -->
+<div class="trust" aria-label="Free US shipping. Made to order. Gift-ready packaging.">
+  <div class="run" id="run"><span>Free US shipping</span><span>Made to order</span><span>Gift-ready packaging</span></div>
+</div>
+
+<!-- A CAIXA FECHA -->
+<section id="close" class="stage" aria-label="Let's make something just for you.">
+  <div class="close-copy"><h2 id="closeText" aria-label="Let's make something just for you." data-text="Let's make something just for you.">Let's make something just for you.</h2></div>
+  <div class="static-box"><picture><source srcset="media/caixa/aberta.avif" type="image/avif"><img src="media/caixa/aberta.png" alt="" width="590" height="640"></picture></div>
+  <div class="box" data-box></div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="etsy-sec">
+  <p class="big">Choose a design, add a name, a date or a message. We take it from there.</p>
+  <div class="btns">
+    <a class="btn p" href="shop.html">Shop now</a>
+    <a class="btn s" href="https://ig.me/m/joyiabox3d" target="_blank" rel="noopener">Request a custom piece</a>
+  </div>
+  <p class="etsy-link"><a href="https://www.etsy.com/shop/JoyiaBox3D" target="_blank" rel="noopener">Also on Etsy</a></p>
+</section>
+</main>
+
+<footer class="site" id="footer">
+  <div class="cols2">
+    <div>
+      <h2>Joyia Box 3D</h2>
+      <p class="where">Handmade in our little Texas studio</p>
+      <ul><li><a href="shop.html">Shop</a></li><li><a href="https://www.etsy.com/shop/JoyiaBox3D" target="_blank" rel="noopener">Also on Etsy</a></li><li><a href="https://instagram.com/joyiabox3d" target="_blank" rel="noopener">Instagram</a></li><li><a href="#returns">Returns</a></li></ul>
+    </div>
+    <div id="returns">
+      <h2>Returns</h2>
+      <p>We accept returns within 14 days of delivery. Items must be unused and in original condition. Message us on Instagram to start a return. If an item arrives damaged or we made a mistake, send a photo and we will replace it or refund you.</p>
+    </div>
+  </div>
+  <div class="fine2"><span>Secure checkout by Stripe &middot; Ships within the US only</span><span>&copy; 2026 Joyia Box 3D</span></div>
+</footer>
+
+<template id="box-tpl">
+  <div class="shadow"></div>
+  <div class="bodywrap" data-bodywrap>
+    <picture><source srcset="media/caixa/corpo.avif" type="image/avif"><img class="layer back" src="media/caixa/corpo.png" alt="" width="800" height="642"></picture>
+    <div class="cards" data-cards></div>
+    <picture><source srcset="media/caixa/corpo.avif" type="image/avif"><img class="layer front" src="media/caixa/corpo.png" alt="" width="800" height="642"></picture>
+  </div>
+  <div class="lid" data-lid><picture><source srcset="media/caixa/tampa.avif" type="image/avif"><img src="media/caixa/tampa.png" alt="" width="800" height="378"></picture></div>
+  <picture><source srcset="media/caixa/fechada.avif" type="image/avif"><img class="whole" data-whole src="media/caixa/fechada.png" alt="" width="796" height="800"></picture>
+  <picture><source srcset="media/caixa/aberta.avif" type="image/avif"><img class="whole open" data-open src="media/caixa/aberta.png" alt="" width="590" height="640"></picture>
+</template>
+
+<script>
+(function(){
+  var qs = new URLSearchParams(location.search);
+  var testMode = qs.has('scroll');
+  var root = document.documentElement;
+  var SCRUB = testMode ? true : 0.5;
+
+  /* [foto, alt] */
+  var HERO_CARDS = [
+    ['caixinhas.jpg','Gift box shaped 3D printed decor in red and cream'],
+    ['bandeja.jpg','Green 3D printed tray holding a watch and a candle'],
+    ['livro.jpg','Keepsake scene printed in 3D inside a book'],
+    ['suporte-vela.jpg','Ribbed 3D printed candle holder'],
+    ['casa-luz.jpg','Little 3D printed house glowing with candlelight']
+  ];
+  /* [foto, alt, proporção, coluna no desktop (3), coluna no celular (2)] */
+  var GALLERY = [
+    ['kit-real.jpg','Printed nativity set on a ribbed tray','4/5',2,0],
+    ['jesus-cadeira.jpg','3D printed figure on a chair','4/3',0,0],
+    ['he-is-risen.jpg','Printed keepsake sign','1/1',1,0],
+    ['livro.jpg','Scene printed inside a book','4/3',0,0],
+    ['suporte-vela.jpg','Candle holder with soft light','4/3',0,0],
+    ['anjo.jpg','3D printed angel','4/5',1,1],
+    ['bandeja.jpg','Green 3D printed tray with a candle','1/1',1,1],
+    ['caixinhas.jpg','Two gift shaped decor pieces','4/3',0,1],
+    ['suporte-meia.jpg','Printed stocking holder','4/5',2,1],
+    ['casa-luz.jpg','Little house lit from inside','1/1',2,1]
+  ];
+
+  /* --- galeria em colunas (vale também no plano B) --- */
+  var nCols = window.innerWidth < 700 ? 2 : 3;
+  var colsEl = document.getElementById('cols');
+  var colNodes = [];
+  for (var i = 0; i < nCols; i++){ var c = document.createElement('div'); c.className = 'col'; colsEl.appendChild(c); colNodes.push(c); }
+  GALLERY.forEach(function(g){
+    var f = document.createElement('figure'); f.style.aspectRatio = g[2];
+    var im = document.createElement('img'); im.loading = 'lazy'; im.src = 'media/fotos/' + g[0]; im.alt = g[1]; im.width = 720; im.height = 540;
+    f.appendChild(im); colNodes[nCols === 3 ? g[3] : g[4]].appendChild(f);
+  });
+
+  /* --- faixa de confiança: repete a faixa (as cópias são aria-hidden) --- */
+  var run = document.getElementById('run');
+  var base = Array.prototype.slice.call(run.children);
+  for (var r = 0; r < 3; r++){
+    base.forEach(function(s){ var cp = s.cloneNode(true); cp.setAttribute('aria-hidden','true'); run.appendChild(cp); });
+  }
+
+  var ctx = null;
+  function toStatic(){
+    try { if (ctx) ctx.revert(); } catch(e) {}
+    root.classList.remove('anim'); root.classList.add('static');
+    if (testMode) setTimeout(function(){ window.scrollTo(0, (parseFloat(qs.get('scroll')) || 0) * (document.documentElement.scrollHeight - window.innerHeight)); }, 400);
+  }
+
+  window.__gs.then(function(ok){
+    if (!ok){ toStatic(); return; }
+    try { animate(); } catch(e){ toStatic(); }
+  });
+
+  function animate(){
+  var G = window.gsap;
+  G.registerPlugin(ScrollTrigger);
+  ScrollTrigger.config({ ignoreMobileResize: true });
+
+  /* --- monta as caixas --- */
+  var tpl = document.getElementById('box-tpl');
+  document.querySelectorAll('[data-box]').forEach(function(box){
+    box.appendChild(tpl.content.cloneNode(true));
+    var cards = box.querySelector('[data-cards]');
+    HERO_CARDS.forEach(function(c){
+      var d = document.createElement('div'); d.className = 'card';
+      var im = document.createElement('img'); im.src = 'media/fotos/' + c[0]; im.alt = c[1]; im.width = 400; im.height = 300;
+      d.appendChild(im); cards.appendChild(d);
+    });
+  });
+
+  /* --- letra por letra --- */
+  function splitChars(el, lineBreak){
+    var text = el.getAttribute('data-text');
+    el.textContent = '';
+    var chars = [];
+    var lines = lineBreak ? text.split('|') : [text];
+    lines.forEach(function(line){
+      var holder = document.createElement('span');
+      if (lineBreak) holder.className = 'l';
+      line.split(' ').forEach(function(word, wi, arr){
+        var w = document.createElement('span'); w.className = 'w'; w.setAttribute('aria-hidden','true');
+        word.split('').forEach(function(ch){
+          var s = document.createElement('span'); s.className = 'c'; s.textContent = ch; w.appendChild(s); chars.push(s);
+        });
+        holder.appendChild(w);
+        if (wi < arr.length - 1) holder.appendChild(document.createTextNode(' '));
+      });
+      el.appendChild(holder);
+    });
+    return chars;
+  }
+  var sChars = splitChars(document.getElementById('slogan'), true);
+  var cChars = splitChars(document.getElementById('closeText'), false);
+
+  ctx = G.context(function(){});
+  ctx.add(function(){
+
+  /* --- leque: valores finais das cartas --- */
+  function HSC(){ return window.innerWidth < 700 ? .72 : .6; }
+  function fan(box, copy, copyScale){
+    var bw = box.offsetWidth;
+    var card = box.querySelector('.card');
+    var cw = card.offsetWidth, ch = card.offsetHeight;
+    var spread = Math.min(bw * .5, (window.innerWidth - cw - 90) / 4);
+    var bodyTop = box.offsetTop;
+    var copyBottom = copy.offsetTop + copy.offsetHeight * copyScale;
+    var initCenter = bodyTop + bw * .848 - bw * .16 - ch / 2;
+    var mid = (copyBottom + 18 + bodyTop - bw * .05) / 2;
+    var cy = Math.min(Math.max(mid, copyBottom + 18 + ch / 2), bodyTop - ch / 2 - bw * .08);
+    var rise = initCenter - cy;
+    var rot = window.innerWidth < 700 ? 8 : 11;
+    return function(i){
+      var k = i - 2;
+      return { x: k * spread, y: -(rise - bw * .04 * k * k), rotation: k * rot, scale: 1 };
+    };
+  }
+  var HOME = { x:0, y:0, rotation:0, scale:.72 };
+  function lidAway(box){ var bw = box.offsetWidth; return { y: -bw * .95, x: bw * .95, rotation: 24, rotationY: 0, opacity: 0 }; }
+  var LID_HOME = { y:0, x:0, rotation:0, rotationY:0, opacity:1 };
+
+  /* ====== HEROI ====== */
+  var hero = document.getElementById('hero');
+  var hBox = hero.querySelector('.box');
+  var hLid = hBox.querySelector('[data-lid]');
+  var hWhole = hBox.querySelector('[data-whole]');
+  var hParts = [hLid, hBox.querySelector('[data-bodywrap]')];
+  var hCards = G.utils.toArray(hBox.querySelectorAll('.card'));
+  var support = document.getElementById('support');
+  var heroCopy = hero.querySelector('.hero-copy');
+  var chamber = document.getElementById('chamber');
+  var printCopy = document.getElementById('printCopy');
+  var lead = document.getElementById('lead');
+  var layerNum = document.getElementById('layerNum');
+  var skip = document.getElementById('skip');
+
+  /* quadros da impressão (61, vindos do vídeo em 4K): PC = 1920x1080 (pasta d), celular em pé = recorte vertical 960x1600 (pasta m).
+     O 1 já está na página como capa (o <picture> escolhe pela mesma regra); os outros entram aos poucos, na ordem do scroll */
+  var NF = 61, LAYERS = 240;
+  var SET = window.matchMedia('(max-aspect-ratio:1/1)').matches ? 'm' : 'd';
+  var canvas = document.getElementById('printCanvas'), ctx2d = canvas.getContext('2d');
+  var frames = new Array(NF), cur = -1, want = 0, inflight = 0;
+  frames[0] = document.getElementById('cover');
+  function src(i){ return 'media/frames-hd/' + SET + '/f' + String(i + 1).padStart(3, '0') + '.webp'; }
+  function good(im){ return im && im.complete && im.naturalWidth; }
+  function sizeCanvas(){
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(chamber.clientWidth * dpr); canvas.height = Math.round(chamber.clientHeight * dpr);
+    cur = -1; draw(want);
+  }
+  function nearestLoaded(i){
+    for (var d = 0; d < NF; d++){
+      if (good(frames[i - d])) return frames[i - d];
+      if (good(frames[i + d])) return frames[i + d];
+    }
+    return null;
+  }
+  function draw(i){
+    want = i;
+    var img = nearestLoaded(i); if (!img) return;
+    if (i === cur) return;
+    cur = i;
+    var cw = canvas.width, ch = canvas.height, iw = img.naturalWidth, ih = img.naturalHeight;
+    var s = Math.max(cw / iw, ch / ih);
+    var narrow = cw / ch < 1;          /* celular: a caixa está no centro do vídeo; corta as laterais */
+    var w = iw * s, h = ih * s, x = (cw - w) / 2, y = (ch - h) * (narrow ? .62 : .5);
+    ctx2d.drawImage(img, x, y, w, h);
+  }
+  function loadFrame(k){
+    inflight++;
+    var im = new Image(); im.decoding = 'async'; frames[k] = im;
+    im.onload = im.onerror = function(){ inflight--; if (Math.abs(k - want) < 3){ cur = -1; draw(want); } pump(); };
+    im.src = src(k);
+  }
+  /* no máximo 3 pedidos ao mesmo tempo; sempre o próximo quadro à frente de onde o scroll está */
+  function pump(){
+    while (inflight < 3){
+      var next = -1, j;
+      for (j = want; j < NF; j++){ if (!frames[j]){ next = j; break; } }
+      if (next < 0){ for (j = 0; j < NF; j++){ if (!frames[j]){ next = j; break; } } }
+      if (next < 0) return;
+      loadFrame(next);
+    }
+  }
+  function startLoading(){ if (document.readyState === 'complete') pump(); else window.addEventListener('load', pump); }
+  var cover = frames[0];
+  if (good(cover)) startLoading(); else { cover.addEventListener('load', startLoading); cover.addEventListener('error', startLoading); }
+
+  var pv = { f:0 };
+  function renderPrint(){
+    var i = Math.round(pv.f * (NF - 1));
+    draw(i); pump();
+    layerNum.textContent = 'Layer ' + Math.round(pv.f * LAYERS) + ' of ' + LAYERS;
+  }
+  sizeCanvas();
+  window.addEventListener('resize', sizeCanvas);
+
+  var O = 3.1;   /* a impressora some, a caixa fechada aparece e a tampa abre */
+  G.set(hLid, { transformPerspective: 900 });
+  G.set(hWhole, { opacity: 1 }); G.set(hParts, { opacity: 0 });   /* a caixa chega igual à logo */
+  G.set(sChars, { opacity: .13, y: 16 });
+  G.set(support, { opacity: 0, y: 12 });
+  G.set(heroCopy, { autoAlpha: 0 });
+  G.set(hBox, { autoAlpha: 0, scale: .86, transformOrigin: '50% 100%' });
+  G.set(hCards, HOME);
+  var tl = G.timeline({ defaults:{ ease:'none' }, scrollTrigger:{
+    trigger: hero, start:'top top', end:'+=300%', pin:true, scrub:SCRUB, anticipatePin:1, invalidateOnRefresh:true,
+    onRefresh: renderPrint }});
+  tl.to(pv, { f:1, duration:2.6, onUpdate:renderPrint }, 0)
+    .to([printCopy, lead], { autoAlpha:0, y:-20, duration:.3 }, 2.45)
+    .to(chamber, { scale:1.25, duration:.45, ease:'power2.in' }, 2.6)
+    .to(chamber, { autoAlpha:0, duration:.25, ease:'power1.in' }, 2.8)
+    .to(hBox, { autoAlpha:1, scale:1, duration:.45, ease:'back.out(1.6)' }, 2.95)
+    .to(hWhole, { opacity:0, duration:.15 }, O + .15)
+    .fromTo(hParts, { opacity:0 }, { opacity:1, duration:.15, immediateRender:false }, O + .15)
+    .fromTo(hLid, LID_HOME, { duration:1.0, ease:'power2.inOut',
+      y:function(){return lidAway(hBox).y}, x:function(){return lidAway(hBox).x}, rotation:18, rotationY:0, opacity:0, immediateRender:false }, O + .3)
+    .set(heroCopy, { autoAlpha:1 }, O + .2)
+    .to(sChars, { opacity:1, y:0, stagger:.04, duration:.4, ease:'power1.out' }, O + .45)
+    .to(support, { opacity:1, y:0, duration:.35 }, O + 1.3)
+    .to(support, { opacity:0, duration:.25 }, O + 1.85)
+    .to(heroCopy, { scale:HSC(), duration:.6, ease:'power2.inOut' }, O + 1.85)
+    .fromTo(hCards, HOME, {
+      x:function(i){return fan(hBox, heroCopy, HSC())(i).x}, y:function(i){return fan(hBox, heroCopy, HSC())(i).y},
+      rotation:function(i){return fan(hBox, heroCopy, HSC())(i).rotation}, scale:1,
+      duration:.9, stagger:.1, ease:'back.out(1.25)' }, O + 2.0)
+    .to({}, { duration:.4 });
+
+  /* "Skip to shop" fica à vista durante a abertura e some quando a loja chega */
+  ScrollTrigger.create({ trigger:'#shop', start:'top 85%',
+    onEnter:function(){ skip.classList.add('gone'); }, onLeaveBack:function(){ skip.classList.remove('gone'); } });
+
+  /* ====== PERSONALIZADOS: cartões que viram ====== */
+  G.utils.toArray('.flip').forEach(function(el){
+    var t = G.timeline({ defaults:{ ease:'none' }, scrollTrigger:{ trigger: el, start:'top 96%', end:'top 12%', scrub: SCRUB }});
+    t.fromTo(el, { rotationY:-95, opacity:0, y:50 }, { rotationY:0, opacity:1, y:0, duration:.4, ease:'power2.out' })
+     .to(el, { rotationY:0, duration:.2 })
+     .to(el, { rotationY:180, duration:.4, ease:'power2.inOut' });
+  });
+
+  /* ====== PROCESSO: números ====== */
+  G.utils.toArray('.step').forEach(function(st){
+    var n = st.querySelector('.n'), bar = st.querySelector('.bar'), target = +n.dataset.n;
+    var o = { v:0 };
+    var t = G.timeline({ defaults:{ ease:'none' }, scrollTrigger:{ trigger: st, start:'top 90%', end:'top 35%', scrub: SCRUB }});
+    t.fromTo(n, { scale:.25, opacity:0, y:60 }, { scale:1, opacity:1, y:0, duration:1 }, 0)
+     .to(o, { v:target, duration:1, onUpdate:function(){ n.textContent = Math.max(1, Math.round(o.v)); } }, 0)
+     .fromTo(bar, { scaleX:0 }, { scaleX:1, duration:1 }, 0.2);
+  });
+
+  /* ====== GALERIA: parallax por coluna ====== */
+  var speeds = nCols === 3 ? [90, 220, 40] : [60, 150];
+  var shift = window.innerWidth < 700 ? .55 : 1;
+  colNodes.forEach(function(col, i){
+    G.fromTo(col, { y: speeds[i] * shift }, { y: -speeds[i] * shift * .6, ease:'none', scrollTrigger:{
+      trigger: colsEl, start:'top bottom', end:'bottom top', scrub: SCRUB }});
+  });
+
+  /* ====== CONFIANÇA: faixa que anda com o scroll ====== */
+  G.fromTo(run, { xPercent: 0 }, { xPercent: -50, ease:'none', scrollTrigger:{
+    trigger: '.trust', start:'top bottom', end:'bottom top', scrub: SCRUB }});
+
+  /* ====== A CAIXA FECHA ====== */
+  var close = document.getElementById('close');
+  var cBox = close.querySelector('.box');
+  var cLid = cBox.querySelector('[data-lid]');
+  var cWhole = cBox.querySelector('[data-open]');   /* fim = logo OFICIAL (tampa entreaberta) */
+  var cParts = [cLid, cBox.querySelector('[data-bodywrap]')];
+  var closeCopy = close.querySelector('.close-copy');
+  var cCards = G.utils.toArray(cBox.querySelectorAll('.card'));
+  G.set(cLid, { transformPerspective: 900 });
+  G.set(cChars, { opacity:.13, y:16 });
+  var ct = G.timeline({ defaults:{ ease:'none' }, scrollTrigger:{
+    trigger: close, start:'top top', end:'+=150%', pin:true, scrub:SCRUB, anticipatePin:1, invalidateOnRefresh:true }});
+  ct.fromTo(cCards, {
+      x:function(i){return fan(cBox, closeCopy, 1)(i).x}, y:function(i){return fan(cBox, closeCopy, 1)(i).y},
+      rotation:function(i){return fan(cBox, closeCopy, 1)(i).rotation}, scale:1 },
+    Object.assign({ duration:1, stagger:.1, ease:'power2.in' }, HOME), 0)
+    .fromTo(cLid, { y:function(){return lidAway(cBox).y}, x:function(){return lidAway(cBox).x}, rotation:18, rotationY:0, opacity:0 },
+      { duration:1.2, ease:'power2.out', opacity:1, rotationY:0, rotation:-9,
+        x:function(){return cBox.offsetWidth * .005}, y:function(){return cBox.offsetWidth * -.065} }, 0.9)
+    .to(cWhole, { opacity:1, duration:.2 }, 2.1)      /* a tampa pousou entreaberta: vira a logo oficial */
+    .to(cBox.querySelector('[data-bodywrap]'), { opacity:0, duration:.2 }, 2.1)
+    .to(cLid, { opacity:0, duration:.2 }, 2.1)
+    .to(cChars, { opacity:1, y:0, stagger:.04, duration:.4, ease:'power1.out' }, 1.8)
+    .to(cBox, { scale:1.03, yoyo:true, repeat:1, duration:.15, transformOrigin:'50% 100%' }, 2.1)
+    .to({}, { duration:.4 });
+
+  });   /* fim do context */
+
+  /* ====== modo de teste: ?scroll=0.5 ====== */
+  function goTest(){
+    var f = parseFloat(qs.get('scroll')) || 0;
+    ScrollTrigger.refresh();
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    window.scrollTo(0, f * max);
+    ScrollTrigger.update();
+    setTimeout(function(){ ScrollTrigger.update(); }, 600);
+  }
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(function(){
+    ScrollTrigger.refresh();
+    if (testMode) setTimeout(goTest, 300);
+  });
+  }
+})();
+
+</script>
+</body>
+</html>

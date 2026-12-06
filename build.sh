@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 rm -rf public && mkdir -p public/img
-cp src/index.html public/
+cp src/index.html src/shop.html public/
 cp src/robots.txt public/
 cp src/sitemap.xml public/
 for b in assets/bundle*.txt; do
@@ -11,4 +11,6 @@ for b in assets/bundle*.txt; do
     printf '%s' "$data" | base64 -d > "$out"
   done < "$b"
 done
+cp -R media public/media
+cp extra-img/* public/img/
 ls -la public public/img
