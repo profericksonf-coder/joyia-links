@@ -201,7 +201,7 @@ footer{margin-top:clamp(60px,10vh,110px);font-size:.85rem;opacity:.85}
 @media (min-width:760px){.shop .grid{grid-template-columns:repeat(3,1fr);gap:18px}}
 @media (min-width:1050px){.shop .grid{grid-template-columns:repeat(4,1fr)}}
 .shop .card{position:static;left:auto;bottom:auto;width:auto;margin:0;padding:0;transform:none;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 24px -14px rgba(52,30,36,.45);display:flex;flex-direction:column}
-.shop .card img{border-radius:0;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#1d1417}
+.shop .card img{border-radius:0;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#fff4e6}
 .shop #sets .card img{aspect-ratio:1/1}
 .shop .info{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
 .shop .sub{font-size:.82rem;color:#6b5a61;margin-top:4px;flex:1;line-height:1.4}
@@ -313,7 +313,7 @@ a.flip:focus-visible{outline:3px solid var(--ouro);outline-offset:4px}
 
 /* favoritos (index) e pagina shop */
 .shop .fav .sub{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;flex:0 1 auto;margin-bottom:auto}
-.shop .fav .row{margin-top:auto;padding-top:12px}
+.shop .fav .row{margin-top:auto;padding-top:12px}.fav .row+.row{margin-top:0;padding-top:8px}.fav .price small{white-space:nowrap;font-size:.6em}
 .shop .fav .info{justify-content:flex-start}
 .seeall{margin-top:30px;text-align:center}
 .btn.rose{background:var(--rosa);color:#fff}
@@ -389,22 +389,23 @@ footer.site .fine2{max-width:1120px;margin:30px auto 0;padding-top:18px;border-t
 <p class="xmas">🎄 Order by Dec 17 for Christmas delivery · Free US shipping</p></div>
 <div class="grid fav" style="margin-top:26px">
 <article class="card">
-  <img src="https://joyiabox3d.com/img/kit_trio.webp" alt="Knit Christmas Trio – Santa, Gingerbread and Penguin, 3D printed" loading="lazy" width="640" height="800">
-  <div class="info"><span class="badge">★ Featured</span><h3>Knit Christmas Trio – Pick Any 3</h3><p class="sub">Tray included · Choose your 3 knit friends at checkout</p>
+  <img src="img/stocking_holders_hero.webp" alt="Christmas Stocking Holders – Tree, Snowman, Santa and Gingerbread on a mantel, 3D printed" loading="lazy" width="900" height="900">
+  <div class="info"><span class="badge">★ Featured</span><h3>Christmas Stocking Holder</h3><p class="sub">Santa, snowman, gingerbread or tree. Fillable weighted base holds heavier stockings.</p>
+  <div class="row"><span class="price">$24.99</span><a class="buy" href="https://buy.stripe.com/9B67sE9ASb3u8zla605EY0O" target="_blank" rel="noopener">Buy one</a></div>
+  <div class="row"><span class="price">$89.99 <small>set of 4</small></span><a class="buy" href="https://buy.stripe.com/cNi14gaEW8Vm7vh2Dy5EY0V" target="_blank" rel="noopener">Buy the set</a></div></div>
+</article>
+<article class="card">
+  <img src="img/kit_trio_v2.webp" alt="Knit Christmas Trio – Santa, Gingerbread and Penguin, 3D printed" loading="lazy" width="640" height="800">
+  <div class="info"><h3>Knit Christmas Trio – Pick Any 3</h3><p class="sub">Tray included · Choose your 3 knit friends at checkout</p>
   <div class="row"><span class="price">$34.99</span><a class="buy" href="https://buy.stripe.com/9B6fZaeVc1sU7vh6TO5EY0U" target="_blank" rel="noopener">Buy now</a></div></div>
 </article>
 <article class="card">
-  <img src="https://joyiabox3d.com/img/kit_elfo_1.webp" alt="Elf Props Kit – 3D printed elf accessories: sleigh, mini toilet, ring light, skateboard and more" loading="lazy" width="960" height="720">
+  <img src="img/kit_elfo_1_v2.webp" alt="Elf Props Kit – 3D printed elf accessories: sleigh, mini toilet, ring light, skateboard and more" loading="lazy" width="960" height="720">
   <div class="info"><span class="badge">New · 15 nights of elf fun</span><h3>Elf Props Kit – 15 Scenes</h3><p class="sub">3D printed props for your Christmas elf: sleigh, mini toilet, ring light, skateboard, swing, "I'm watching you" sign and more. Free US shipping included.</p>
   <div class="row"><span class="price">$54.90</span><a class="buy" href="https://buy.stripe.com/4gM28kaEWb3u02P4LG5EY0Q" target="_blank" rel="noopener">Buy now</a></div></div>
 </article>
 <article class="card">
-  <img src="img/set_helives_en.webp" alt="He Lives Plaque (crown of thorns) + Mini Jesus – real photo of the assembled set" loading="lazy" width="640" height="640">
-  <div class="info"><h3>He Lives Plaque (crown of thorns) + Mini Jesus</h3><p class="sub">He Lives Set, ready to gift.</p>
-  <div class="row"><span class="price">$32.99</span><a class="buy" href="https://buy.stripe.com/5kQdR27sK4F6g1Nemg5EY0g" target="_blank" rel="noopener">Buy now</a></div></div>
-</article>
-<article class="card">
-  <img src="https://joyiabox3d.com/img/kit_build_v2.webp" alt="Build Your Set – Pick 3 – 3D printed Christmas decor" loading="lazy" width="640" height="800">
+  <img src="img/kit_build_v2_n2.webp" alt="Build Your Set – Pick 3 – 3D printed Christmas decor" loading="lazy" width="800" height="800">
   <div class="info"><h3>Nativity and Faith Decor Set – Pick 3</h3><p class="sub">Any 3 pieces from our Nativity &amp; Faith collection. Choose your picks at checkout.</p>
   <div class="row"><span class="price">$49.99</span><a class="buy" href="https://buy.stripe.com/6oU8wI7sK2wY8zlemg5EY0z" target="_blank" rel="noopener">Buy now</a></div></div>
 </article>
