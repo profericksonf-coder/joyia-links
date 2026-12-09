@@ -341,6 +341,43 @@ footer.site a:hover{color:#fff}
 footer.site #returns p{max-width:60ch;color:rgba(255,246,236,.88)}
 footer.site .fine2{max-width:1120px;margin:30px auto 0;padding-top:18px;border-top:1px solid rgba(255,246,236,.18);display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;color:rgba(255,246,236,.8);font-size:.875rem}
 #returns{scroll-margin-top:70px}
+/* photo gallery */
+article[data-gallery]{position:relative;cursor:pointer}
+article[data-gallery] .info,article[data-gallery] details,article[data-gallery] .row{cursor:default}
+article[data-gallery] summary,article[data-gallery] a,article[data-gallery] button{cursor:pointer}
+.gbtn{position:absolute;top:10px;left:10px;z-index:3;display:inline-flex;align-items:center;gap:7px;min-height:44px;min-width:44px;padding:0 14px;border:0;border-radius:999px;background:rgba(52,30,36,.84);color:#fff;font:800 .82rem/1 var(--sans);cursor:pointer;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);transition:background .2s}
+.gbtn:hover{background:var(--rosa-esc)}
+.gbtn svg{width:18px;height:18px;flex:none}
+.gbtn:focus-visible,.gm button:focus-visible,.gm a:focus-visible,.gm video:focus-visible{outline:3px solid var(--ouro);outline-offset:2px}
+html.gm-open{overflow:hidden}
+.gm[hidden]{display:none}
+.gm{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;background:rgba(30,16,20,.88);padding:12px}
+.gm-box{display:flex;flex-direction:column;width:min(1040px,100%);height:min(100%,880px);background:var(--creme);color:var(--tinta);border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.gm-hd{display:flex;align-items:center;gap:10px;padding:8px 8px 8px 18px}
+.gm-hd h2{flex:1;margin:0;font:700 1.05rem/1.25 var(--serif);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gm-x{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:var(--tinta);font-size:1.7rem;line-height:1;cursor:pointer}
+.gm-x:hover{background:rgba(52,30,36,.1)}
+.gm-stage{position:relative;flex:1;min-height:0;background:#1f1317;touch-action:pan-y;-webkit-user-select:none;user-select:none}
+.gm-stage img,.gm-stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#1f1317}
+.gm-nav{position:absolute;top:50%;z-index:2;transform:translateY(-50%);width:48px;height:48px;border:0;border-radius:50%;background:rgba(255,255,255,.9);color:var(--tinta);font-size:1.7rem;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.gm-nav:hover{background:#fff}
+.gm-prev{left:10px}.gm-next{right:10px}
+.gm-meta{display:flex;justify-content:space-between;gap:10px;padding:8px 16px 0;font-size:.84rem;color:#5a4850}
+.gm-thumbs{display:flex;gap:8px;overflow-x:auto;padding:8px 14px 10px;scrollbar-width:thin}
+.gm-thumbs button{position:relative;flex:none;width:64px;height:64px;padding:0;border:3px solid transparent;border-radius:12px;overflow:hidden;background:#fff;cursor:pointer}
+.gm-thumbs button[aria-current=true]{border-color:var(--rosa)}
+.gm-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.gm-thumbs .pv::after{content:"\25B6";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.1rem;background:rgba(0,0,0,.35)}
+.gm-buy{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 14px;padding:2px 14px 14px}
+.gm-buy .row{margin:0}
+@media (max-width:700px){.gm{padding:0}.gm-box{height:100%;border-radius:0}.gm-nav{width:44px;height:44px}.gm-thumbs button{width:54px;height:54px}}
+@media (prefers-reduced-motion:no-preference){.gm-stage img{animation:gmf .18s ease-out}@keyframes gmf{from{opacity:.4}to{opacity:1}}}
+/* buy rows cloned into the modal sit outside .shop, so repeat the .shop row/price/buy styles here */
+.gm-buy .row{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;margin:0}
+.gm-buy .price{font-weight:800;color:var(--rosa-esc);font-size:1.2rem}
+.gm-buy .price small{font-size:.8rem;font-weight:600;opacity:.75}
+.gm-buy .buy{display:inline-block;text-align:center;background:var(--rosa);color:#fff;text-decoration:none;font-weight:800;font-size:.95rem;padding:11px 16px;border-radius:12px;min-height:44px;line-height:22px;white-space:nowrap;transition:background .2s}
+.gm-buy .buy:hover{background:var(--rosa-esc)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://joyiabox3d.com/#org","name":"Joyia Box 3D","url":"https://joyiabox3d.com/","logo":"https://joyiabox3d.com/media/marca/logo-128.png","description":"3D printed Christmas and faith decor and gifts, made to order in Forney, Texas. Free shipping anywhere in the US, including Alaska and Hawaii (already included in the price)","address":{"@type":"PostalAddress","addressLocality":"Forney","addressRegion":"TX","addressCountry":"US"},"areaServed":"US","sameAs":["https://www.etsy.com/shop/JoyiaBox3D","https://www.instagram.com/joyiabox3d"]},{"@type":"WebSite","@id":"https://joyiabox3d.com/#website","url":"https://joyiabox3d.com/","name":"Joyia Box 3D","publisher":{"@id":"https://joyiabox3d.com/#org"}}]}</script>
 </head>
@@ -388,24 +425,24 @@ footer.site .fine2{max-width:1120px;margin:30px auto 0;padding-top:18px;border-t
 <div class="head2"><h2>Shop our <em>favorites</em></h2>
 <p class="xmas">🎄 Order by Dec 17 for Christmas delivery · Free US shipping</p></div>
 <div class="grid fav" style="margin-top:26px">
-<article class="card">
-  <img src="img/stocking_holders_hero.webp" alt="Christmas Stocking Holders – Tree, Snowman, Santa and Gingerbread on a mantel, 3D printed" loading="lazy" width="900" height="900">
+<article data-gallery="stocking-holder" class="card">
+  <img src="img/stocking_holders_hero.webp" alt="Christmas Stocking Holders – Tree, Snowman, Santa and Gingerbread on a mantel, 3D printed" loading="lazy" width="900" height="900"><button type="button" class="gbtn" aria-label="Open photo gallery for Christmas Stocking Holder: 7 photos + 1 video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>7 photos + 1 video</span></button>
   <div class="info"><span class="badge">★ Featured</span><h3>Christmas Stocking Holder</h3><p class="sub">Santa, snowman, gingerbread or tree. Fillable weighted base holds heavier stockings.</p>
   <div class="row"><span class="price">$24.99</span><a class="buy" href="https://buy.stripe.com/9B67sE9ASb3u8zla605EY0O" target="_blank" rel="noopener">Buy one</a></div>
   <div class="row"><span class="price">$89.99 <small>set of 4</small></span><a class="buy" href="https://buy.stripe.com/cNi14gaEW8Vm7vh2Dy5EY0V" target="_blank" rel="noopener">Buy the set</a></div></div>
 </article>
-<article class="card">
-  <img src="img/kit_trio_v2.webp" alt="Knit Christmas Trio – Santa, Gingerbread and Penguin, 3D printed" loading="lazy" width="640" height="800">
+<article data-gallery="knit-christmas-trio" class="card">
+  <img src="img/kit_trio_v2.webp" alt="Knit Christmas Trio – Santa, Gingerbread and Penguin, 3D printed" loading="lazy" width="640" height="800"><button type="button" class="gbtn" aria-label="Open photo gallery for Knit Christmas Trio – Pick Any 3: 6 photos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>6 photos</span></button>
   <div class="info"><h3>Knit Christmas Trio – Pick Any 3</h3><p class="sub">Tray included · Choose your 3 knit friends at checkout</p>
   <div class="row"><span class="price">$34.99</span><a class="buy" href="https://buy.stripe.com/9B6fZaeVc1sU7vh6TO5EY0U" target="_blank" rel="noopener">Buy now</a></div></div>
 </article>
-<article class="card">
-  <img src="img/kit_elfo_1_v2.webp" alt="Elf Props Kit – 3D printed elf accessories: sleigh, mini toilet, ring light, skateboard and more" loading="lazy" width="960" height="720">
+<article data-gallery="elf-props-kit" class="card">
+  <img src="img/kit_elfo_1_v2.webp" alt="Elf Props Kit – 3D printed elf accessories: sleigh, mini toilet, ring light, skateboard and more" loading="lazy" width="960" height="720"><button type="button" class="gbtn" aria-label="Open photo gallery for Elf Props Kit – 15 Scenes: 5 photos + 1 video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>5 photos + 1 video</span></button>
   <div class="info"><span class="badge">New · 15 nights of elf fun</span><h3>Elf Props Kit – 15 Scenes</h3><p class="sub">3D printed props for your Christmas elf: sleigh, mini toilet, ring light, skateboard, swing, "I'm watching you" sign and more. Free US shipping included.</p>
   <div class="row"><span class="price">$54.90</span><a class="buy" href="https://buy.stripe.com/4gM28kaEWb3u02P4LG5EY0Q" target="_blank" rel="noopener">Buy now</a></div></div>
 </article>
-<article class="card">
-  <img src="img/kit_build_v2_n2.webp" alt="Build Your Set – Pick 3 – 3D printed Christmas decor" loading="lazy" width="800" height="800">
+<article data-gallery="nativity-faith-set" class="card">
+  <img src="img/kit_build_v2_n2.webp" alt="Build Your Set – Pick 3 – 3D printed Christmas decor" loading="lazy" width="800" height="800"><button type="button" class="gbtn" aria-label="Open photo gallery for Nativity and Faith Decor Set – Pick 3: 5 photos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>5 photos</span></button>
   <div class="info"><h3>Nativity and Faith Decor Set – Pick 3</h3><p class="sub">Any 3 pieces from our Nativity &amp; Faith collection. Choose your picks at checkout.</p>
   <div class="row"><span class="price">$49.99</span><a class="buy" href="https://buy.stripe.com/6oU8wI7sK2wY8zlemg5EY0z" target="_blank" rel="noopener">Buy now</a></div></div>
 </article>
@@ -793,6 +830,95 @@ footer.site .fine2{max-width:1120px;margin:30px auto 0;padding-top:18px;border-t
   }
 })();
 
+</script>
+<script type="application/json" id="gallery-data">{"s":{"g-3f3d62f511":{"t":"i","s":"img/g-3f3d62f511.webp","th":"img/t-3f3d62f511.webp","w":1200,"h":1200,"a":"He Lives plaque with a Mini Jesus, two pieces of the Nativity and Faith Decor Set"},"g-44b332ead4":{"t":"i","s":"img/g-44b332ead4.webp","th":"img/t-44b332ead4.webp","w":1200,"h":896,"a":"Pink knit Christmas trio on a ribbed pink tray with a penguin, a tree and Santa, on a clean light background"},"g-2477cf0ec1":{"t":"i","s":"img/g-2477cf0ec1.webp","th":"img/t-2477cf0ec1.webp","w":1200,"h":896,"a":"Stocking holders on an entryway console with a wreath and stockings"},"g-0fcde93997":{"t":"i","s":"img/g-0fcde93997.webp","th":"img/t-0fcde93997.webp","w":1200,"h":1200,"a":"Green Japandi Christmas tree and Nativity Stable Lamp together, angled view"},"g-a29dda2ee4":{"t":"i","s":"img/g-a29dda2ee4.webp","th":"img/t-a29dda2ee4.webp","w":900,"h":1200,"a":"Santa and gingerbread stocking holders, studio photo on a light background"},"g-a364e5a58a":{"t":"i","s":"img/g-a364e5a58a.webp","th":"img/t-a364e5a58a.webp","w":1200,"h":896,"a":"Four stocking holders (tree, Santa, snowman and gingerbread) side by side on a clean light background"},"g-87114c45d7":{"t":"i","s":"img/g-87114c45d7.webp","th":"img/t-87114c45d7.webp","w":1200,"h":896,"a":"Stocking holders on a wooden mantel with stockings hanging beside lit candles and string lights"},"g-cd54df0f96":{"t":"i","s":"img/g-cd54df0f96.webp","th":"img/t-cd54df0f96.webp","w":900,"h":1200,"a":"Santa and tree stocking holders with stockings hanging from a mantel over a fireplace"},"v-a1327cd1dd":{"t":"v","s":"img/v-a1327cd1dd.mp4","th":"img/p-a1327cd1dd.webp","po":"img/p-a1327cd1dd.webp","w":540,"h":960,"d":14.8,"a":"Short video of the product: Christmas Stocking Holder for Mantel"},"g-38da70fd73":{"t":"i","s":"img/g-38da70fd73.webp","th":"img/t-38da70fd73.webp","w":1200,"h":900,"a":"Elf Props Kit laid out on a wooden table: sleigh, letter, ring light, mini toilet, skateboard, popcorn and more"},"g-b156367809":{"t":"i","s":"img/g-b156367809.webp","th":"img/t-b156367809.webp","w":1200,"h":900,"a":"Elf wearing sunglasses with the ring light, popcorn and a cereal bowl"},"g-36318473a1":{"t":"i","s":"img/g-36318473a1.webp","th":"img/t-36318473a1.webp","w":1200,"h":1200,"a":"White Open Book Nativity lamp, one of the pieces in the Nativity and Faith Decor Set"},"g-3fe6cff7ab":{"t":"i","s":"img/g-3fe6cff7ab.webp","th":"img/t-3fe6cff7ab.webp","w":1200,"h":896,"a":"Blue knit-look snowman, tree and Santa on a blue tray by a snowy window"},"g-1f9a4379ba":{"t":"i","s":"img/g-1f9a4379ba.webp","th":"img/t-1f9a4379ba.webp","w":1200,"h":896,"a":"Four Christmas stocking holders (tree, Santa, snowman and gingerbread) on a white fireplace mantel with stockings hanging below"},"g-eac9082d09":{"t":"i","s":"img/g-eac9082d09.webp","th":"img/t-eac9082d09.webp","w":1200,"h":900,"a":"Real, unedited photo of the Elf Props Kit pieces laid out on a dark wooden table"},"g-4141993aba":{"t":"i","s":"img/g-4141993aba.webp","th":"img/t-4141993aba.webp","w":1200,"h":900,"a":"Tree stocking holder on a white table next to a standard mug for scale, with a tabletop size label"},"g-f060bf62ba":{"t":"i","s":"img/g-f060bf62ba.webp","th":"img/t-f060bf62ba.webp","w":1200,"h":896,"a":"Knit-look penguin, Santa and polar bear on a ribbed caramel tray on a marble kitchen counter"},"g-219a9ffb72":{"t":"i","s":"img/g-219a9ffb72.webp","th":"img/t-219a9ffb72.webp","w":1200,"h":1200,"a":"Green Japandi Christmas tree and Nativity Stable Lamp, two pieces that can be picked for the Nativity and Faith Decor Set"},"g-135719d19c":{"t":"i","s":"img/g-135719d19c.webp","th":"img/t-135719d19c.webp","w":1200,"h":1200,"a":"White Holy Family nativity figurine, one of the pieces in the Nativity and Faith Decor Set"},"g-b23db86f9e":{"t":"i","s":"img/g-b23db86f9e.webp","th":"img/t-b23db86f9e.webp","w":900,"h":1200,"a":"Knit-look penguin, Santa and polar bear on a caramel tray, studio photo"},"v-9b3f84564e":{"t":"v","s":"img/v-9b3f84564e.mp4","th":"img/p-9b3f84564e.webp","po":"img/p-9b3f84564e.webp","w":540,"h":960,"d":14.5,"a":"Short video of the product: Elf Props Kit"},"g-55ac016dda":{"t":"i","s":"img/g-55ac016dda.webp","th":"img/t-55ac016dda.webp","w":1200,"h":900,"a":"Elf on a bathroom break with the mini toilet, toilet paper holder and book"},"g-90ee7291a3":{"t":"i","s":"img/g-90ee7291a3.webp","th":"img/t-90ee7291a3.webp","w":900,"h":1200,"a":"Pink knit-look trio on a pink tray, studio photo"},"g-6c8d295668":{"t":"i","s":"img/g-6c8d295668.webp","th":"img/t-6c8d295668.webp","w":1200,"h":900,"a":"Elf with the I'm watching you sign and candy cane skateboard on a shelf by a Christmas tree"},"g-365236c8ae":{"t":"i","s":"img/g-365236c8ae.webp","th":"img/t-365236c8ae.webp","w":1200,"h":896,"a":"Knit Christmas Trio in three color options (pink, blue and caramel trays) on a console table by a lit garland"}},"g":{"stocking-holder":{"t":"Christmas Stocking Holder","i":["g-1f9a4379ba","g-87114c45d7","g-a364e5a58a","g-2477cf0ec1","g-4141993aba","g-a29dda2ee4","g-cd54df0f96","v-a1327cd1dd"]},"knit-christmas-trio":{"t":"Knit Christmas Trio – Pick Any 3","i":["g-365236c8ae","g-44b332ead4","g-f060bf62ba","g-3fe6cff7ab","g-90ee7291a3","g-b23db86f9e"]},"elf-props-kit":{"t":"Elf Props Kit – 15 Scenes","i":["g-38da70fd73","g-eac9082d09","g-55ac016dda","g-b156367809","g-6c8d295668","v-9b3f84564e"]},"nativity-faith-set":{"t":"Nativity and Faith Decor Set – Pick 3","i":["g-219a9ffb72","g-0fcde93997","g-135719d19c","g-36318473a1","g-3f3d62f511"]}}}</script>
+<script>
+(function(){
+var el=document.getElementById('gallery-data');if(!el)return;
+var D=JSON.parse(el.textContent),S=D.s,G=D.g;
+var root,stage,thumbs,title,count,live,buy,closeB,cur=null,idx=0,opener=null,tx=0,ty=0;
+function h(t,c,a){var e=document.createElement(t);if(c)e.className=c;if(a)for(var k in a)e.setAttribute(k,a[k]);return e}
+function build(){
+root=h('div','gm',{role:'dialog','aria-modal':'true','aria-labelledby':'gm-t',hidden:''});
+var box=h('div','gm-box'),hd=h('div','gm-hd');
+title=h('h2','',{id:'gm-t'});
+closeB=h('button','gm-x',{type:'button','aria-label':'Close photo gallery'});closeB.textContent='\u00D7';
+hd.appendChild(title);hd.appendChild(closeB);
+stage=h('div','gm-stage',{role:'group','aria-roledescription':'carousel','aria-label':'Product photos'});
+var pv=h('button','gm-nav gm-prev',{type:'button','aria-label':'Previous photo'});pv.textContent='\u2039';
+var nx=h('button','gm-nav gm-next',{type:'button','aria-label':'Next photo'});nx.textContent='\u203A';
+var meta=h('div','gm-meta');count=h('span');live=h('span','',{'aria-live':'polite','aria-atomic':'true','style':'position:absolute;left:-9999px'});
+meta.appendChild(count);meta.appendChild(live);
+thumbs=h('div','gm-thumbs',{role:'group','aria-label':'Photo thumbnails'});
+buy=h('div','gm-buy');
+stage.appendChild(pv);stage.appendChild(nx);
+box.appendChild(hd);box.appendChild(stage);box.appendChild(meta);box.appendChild(thumbs);box.appendChild(buy);root.appendChild(box);
+document.body.appendChild(root);
+closeB.addEventListener('click',close);
+pv.addEventListener('click',function(){go(-1)});nx.addEventListener('click',function(){go(1)});
+root.addEventListener('click',function(e){if(e.target===root)close()});
+stage.addEventListener('touchstart',function(e){var t=e.changedTouches[0];tx=t.clientX;ty=t.clientY},{passive:true});
+stage.addEventListener('touchend',function(e){if(e.target.tagName==='VIDEO')return;var t=e.changedTouches[0],dx=t.clientX-tx,dy=t.clientY-ty;if(Math.abs(dx)>45&&Math.abs(dx)>1.4*Math.abs(dy))go(dx<0?1:-1)},{passive:true});
+}
+function media(){var m=stage.querySelector('img,video');return m}
+function clearMedia(){var m=stage.querySelectorAll('img,video');for(var i=0;i<m.length;i++){if(m[i].tagName==='VIDEO'){try{m[i].pause()}catch(x){}m[i].removeAttribute('src');m[i].load&&m[i].load()}stage.removeChild(m[i])}}
+function show(i){
+var g=G[cur],n=g.i.length;idx=(i+n)%n;var s=S[g.i[idx]];clearMedia();var m;
+if(s.t==='v'){m=h('video','',{controls:'',playsinline:'',preload:'none',poster:s.po,'aria-label':s.a});m.muted=true;m.setAttribute('muted','');m.src=s.s}
+else{m=h('img','',{src:s.s,alt:s.a,width:s.w,height:s.h,decoding:'async'})}
+stage.insertBefore(m,stage.firstChild);
+var kind=s.t==='v'?'Video':'Photo';
+count.textContent=kind+' '+(idx+1)+' of '+n;
+live.textContent=kind+' '+(idx+1)+' of '+n+': '+s.a;
+var b=thumbs.children;for(var j=0;j<b.length;j++){if(j===idx){b[j].setAttribute('aria-current','true')}else b[j].removeAttribute('aria-current')}
+var cb=b[idx];if(cb&&cb.scrollIntoView){var tb=thumbs.getBoundingClientRect(),r=cb.getBoundingClientRect();thumbs.scrollLeft+=r.left-tb.left-(tb.width-r.width)/2}
+[idx-1,idx+1].forEach(function(k){var q=S[g.i[(k+n)%n]];if(q&&q.t==='i'){var im=new Image();im.src=q.s}});
+}
+function go(d){show(idx+d)}
+function open(art,i,from){
+if(!root)build();
+cur=art.getAttribute('data-gallery');var g=G[cur];if(!g)return;opener=from||null;
+title.textContent=g.t;thumbs.textContent='';
+g.i.forEach(function(id,k){var s=S[id];var b=h('button',s.t==='v'?'pv':'',{type:'button','aria-label':(s.t==='v'?'Show video ':'Show photo ')+(k+1)+' of '+g.i.length+': '+s.a});
+var im=h('img','',{src:s.th,alt:'',width:64,height:64,loading:'lazy'});b.appendChild(im);b.addEventListener('click',function(){show(k)});thumbs.appendChild(b)});
+buy.textContent='';var rows=art.querySelectorAll('.row');for(var r=0;r<rows.length;r++)buy.appendChild(rows[r].cloneNode(true));
+['header.top','main'].forEach(function(q){var e=document.querySelector(q);if(e){e.inert=true;e.setAttribute('aria-hidden','true')}});
+document.documentElement.classList.add('gm-open');root.hidden=false;show(i||0);closeB.focus();
+}
+function close(){
+if(!root||root.hidden)return;clearMedia();root.hidden=true;document.documentElement.classList.remove('gm-open');
+['header.top','main'].forEach(function(q){var e=document.querySelector(q);if(e){e.inert=false;e.removeAttribute('aria-hidden')}});
+if(opener&&document.contains(opener))opener.focus();
+}
+document.addEventListener('keydown',function(e){
+if(!root||root.hidden)return;
+if(e.key==='Escape'){e.preventDefault();close();return}
+var vid=e.target&&e.target.tagName==='VIDEO';
+if(e.key==='ArrowLeft'&&!vid){e.preventDefault();go(-1)}
+else if(e.key==='ArrowRight'&&!vid){e.preventDefault();go(1)}
+else if(e.key==='Home'&&!vid){e.preventDefault();show(0)}
+else if(e.key==='End'&&!vid){e.preventDefault();show(G[cur].i.length-1)}
+else if(e.key==='Tab'){
+var f=[].slice.call(root.querySelectorAll('button,a[href],video[controls]')).filter(function(x){return x.offsetParent!==null});
+if(!f.length)return;var a=f[0],z=f[f.length-1];
+if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}
+else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}
+else if(!root.contains(document.activeElement)){e.preventDefault();a.focus()}
+}
+});
+document.addEventListener('click',function(e){
+var t=e.target;if(!t.closest)return;
+var art=t.closest('article[data-gallery]');if(!art)return;
+var th=t.closest('.thumbs a');
+if(th){var g=G[art.getAttribute('data-gallery')],base=(th.getAttribute('href')||'').split('/').pop();
+for(var k=0;k<g.i.length;k++){if(S[g.i[k]].s.split('/').pop()===base){e.preventDefault();open(art,k,th);return}}return}
+var b=t.closest('.gbtn');
+if(b){open(art,0,b);return}
+if(t.closest('a,button,summary,details,input,select,textarea,label,.row'))return;
+if(window.getSelection&&String(window.getSelection()))return;
+open(art,0,art.querySelector('.gbtn'));
+});
+})();
 </script>
 </body>
 </html>
