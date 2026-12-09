@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ | Joyia Box 3D</title>
+<meta name="description" content="Answers about Joyia Box 3D: materials, colors, processing time, free US shipping including Alaska and Hawaii, pickup in Forney, TX, and returns.">
+<link rel="canonical" href="https://joyiabox3d.com/faq.html"><meta property="og:url" content="https://joyiabox3d.com/faq.html"><meta property="og:type" content="website">
+<meta property="og:title" content="FAQ | Joyia Box 3D">
+<meta property="og:description" content="Answers about Joyia Box 3D: materials, colors, processing time, free US shipping including Alaska and Hawaii, pickup in Forney, TX, and returns.">
+<meta property="og:image" content="https://joyiabox3d.com/media/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="media/marca/logo-128.png" type="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+(function(){var d=document.documentElement;d.className=d.className.replace('no-js','js');if(new Date()>=new Date(2026,11,18))d.classList.add('xmas-off');})();
+</script>
+<style>
+@font-face{font-family:"Fraunces";src:url("media/fonts/Fraunces.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Nunito";src:url("media/fonts/Nunito.ttf") format("truetype");font-weight:200 1000;font-display:swap}
+
+:root{
+  --rosa:#C8325F; --rosa-esc:#A02048; --ouro:#F59E0B;
+  --creme:#FFF6EC; --creme-2:#F7E9DC; --tinta:#341E24;
+  --serif:"Fraunces",Georgia,serif; --sans:"Nunito",system-ui,sans-serif;
+  --bw:min(30vw,40vh);
+  --gut:clamp(20px,5vw,72px);
+}
+@media (max-width:700px){:root{--bw:min(64vw,34vh)}}
+@media (min-width:1100px){:root{--bw:min(28vw,40vh)}}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;-webkit-text-size-adjust:100%}
+body{overflow-x:clip;background:var(--creme);color:var(--tinta);font-family:var(--sans);font-size:1.0625rem;line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* barra fixa */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;
+  height:58px;padding:0 var(--gut);background:rgba(255,246,236,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(52,30,36,.08)}
+.top img{height:42px;width:auto}
+.top a.etsy{font-weight:800;font-size:.9rem;text-decoration:none;color:var(--rosa-esc);padding:8px 14px;border-radius:99px;border:1.5px solid var(--rosa-esc)}
+.top a.etsy:hover{background:var(--rosa-esc);color:var(--creme)}
+
+/* ====== A CAIXA (render no estilo do logo: corpo + tampa recortados) ====== */
+.stage{position:relative;height:100vh;height:100svh;width:100%;overflow:hidden}
+.box{position:absolute;left:50%;bottom:clamp(20px,5vh,56px);width:var(--bw);height:calc(var(--bw)*.803);margin-left:calc(var(--bw)/-2)}
+.box img.layer{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;user-select:none}
+.back{z-index:1}
+.front{z-index:3;clip-path:polygon(0 17%,90% 15.5%,100% 3%,100% 100%,0 100%)}
+.lid{position:absolute;z-index:4;left:-3%;width:106%;bottom:calc(100% - var(--bw)*.215);transform-origin:50% 80%;
+  filter:drop-shadow(0 14px 14px rgba(52,30,36,.22))}
+.lid img{display:block;width:100%;height:auto}
+/* a caixa FECHADA igual à logo: entra por cima quando a tampa assenta */
+.box img.whole{position:absolute;z-index:5;left:-.2%;width:106%;height:auto;bottom:0;opacity:0;pointer-events:none;user-select:none}
+.box img.whole.open{left:-2.5%;width:103%}   /* a logo oficial (tampa entreaberta) */
+.cards{position:absolute;z-index:2;left:0;right:0;bottom:0;height:0}
+.card{position:absolute;left:50%;bottom:calc(var(--bw)*.16);width:calc(var(--bw)*.52);margin-left:calc(var(--bw)*-.26);
+  padding:calc(var(--bw)*.022);background:#fff;border-radius:6px;transform-origin:50% 130%;
+  box-shadow:0 12px 26px -10px rgba(52,30,36,.45)}
+.card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.shadow{position:absolute;z-index:0;left:4%;right:2%;bottom:-2%;height:9%;border-radius:50%;background:rgba(52,30,36,.25);filter:blur(12px)}
+
+/* ====== A IMPRESSORA (abertura: vídeo real da impressão, controlado pelo scroll quadro a quadro) ====== */
+.chamber{position:absolute;z-index:5;inset:0;overflow:hidden;background:#1d1216;pointer-events:none;transform-origin:50% 62%}
+.chamber canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.chamber::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,18,22,.82) 0%,rgba(29,18,22,.55) 30%,rgba(29,18,22,0) 52%),radial-gradient(ellipse at 50% 70%,rgba(29,18,22,0) 35%,rgba(29,18,22,.55) 100%)}
+.print-copy{position:absolute;z-index:6;left:0;right:0;top:calc(58px + clamp(22px,6vh,64px));text-align:center;padding:0 var(--gut);color:var(--creme);pointer-events:none}
+.print-copy .eyebrow{color:#F4B8C8}
+.print-copy h2{margin-top:.45em;font-size:clamp(2rem,5.4vw,4.6rem);color:var(--creme);text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.print-copy h2 em{font-style:normal;color:#F48BA8}
+.counter{margin-top:1.1em;display:inline-flex;gap:.6em;align-items:center;font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  font-variant-numeric:tabular-nums;color:var(--ouro);background:rgba(29,18,22,.55);border:1px solid rgba(245,158,11,.35);border-radius:99px;padding:.5em 1.1em}
+.counter i{width:.55em;height:.55em;border-radius:50%;background:var(--ouro);box-shadow:0 0 10px var(--ouro)}
+.head{position:absolute;z-index:7;left:0;top:0;width:calc(var(--bw)*.34);pointer-events:none;will-change:transform;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
+.head img{display:block;width:100%;height:auto}
+.hotline{position:absolute;z-index:6;left:0;top:0;height:3px;border-radius:3px;pointer-events:none;opacity:0;will-change:transform;
+  background:linear-gradient(90deg,rgba(255,120,150,0),#FFB3C6 20%,#fff 50%,#FFB3C6 80%,rgba(255,120,150,0));box-shadow:0 0 12px 3px rgba(255,90,130,.7)}
+.bodywrap{position:absolute;inset:0}
+
+/* ====== HEROI (css) ====== */
+#hero{background:var(--creme)}
+.hero-copy{position:absolute;z-index:4;left:0;right:0;top:calc(58px + clamp(18px,4.5vh,52px));text-align:center;padding:0 var(--gut);pointer-events:none;transform-origin:50% 0}
+.eyebrow{font-weight:800;text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;color:var(--rosa-esc)}
+.slogan{font-family:var(--serif);font-weight:560;font-size:clamp(2.3rem,min(6.6vw,11vh),6.1rem);line-height:1.02;letter-spacing:-.02em;margin-top:.5em;color:var(--tinta);
+  font-variation-settings:"opsz" 144}
+.slogan .l{display:block}
+.slogan .w{display:inline-block;white-space:nowrap}
+.slogan .c{display:inline-block;will-change:transform,opacity}
+.slogan em{font-style:normal;color:var(--rosa)}
+.support{margin:.9em auto 0;max-width:30ch;font-size:clamp(.95rem,1.5vw,1.15rem);color:rgba(52,30,36,.8)}
+.hint{position:absolute;z-index:4;left:50%;bottom:calc(clamp(20px,5vh,56px) + var(--bw)*.8 + 1.3 * var(--bw)*.0 + 14px);transform:translateX(-50%);font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--rosa-esc);display:none}
+
+/* ====== PERSONALIZADOS ====== */
+.sec{padding:clamp(80px,14vh,170px) var(--gut)}
+h2{font-family:var(--serif);font-weight:560;font-size:clamp(2.1rem,5.2vw,4.4rem);line-height:1.05;letter-spacing:-.02em;font-variation-settings:"opsz" 144}
+h2 em{font-style:normal;color:var(--rosa)}
+.name-sec{background:var(--creme)}
+.name-sec .lead{max-width:16ch}
+.flips{margin-top:clamp(40px,7vh,84px);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,28px);perspective:1400px}
+@media (max-width:820px){.flips{grid-template-columns:repeat(2,1fr)}}
+.flip{position:relative;aspect-ratio:3/4;transform-style:preserve-3d;will-change:transform}
+.face{position:absolute;inset:0;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(14px,2vw,26px)}
+.face.f{color:var(--creme);
+  background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 6px),linear-gradient(160deg,var(--rosa),var(--rosa-esc));
+  box-shadow:0 22px 34px -18px rgba(160,32,72,.7)}
+.face.f i{position:absolute;top:clamp(14px,2vw,24px);left:clamp(14px,2vw,26px);width:clamp(44px,5vw,64px);padding:6px;border-radius:12px;background:var(--creme)}.face.f i img{width:100%;height:auto}
+.face.f h3{font-family:var(--serif);font-weight:600;font-size:clamp(1.3rem,2.4vw,2.1rem);line-height:1.05;font-variation-settings:"opsz" 144}
+.face.b{transform:rotateY(180deg);background:var(--creme-2);border:2px solid var(--rosa);color:var(--tinta);justify-content:center;
+  box-shadow:0 22px 34px -18px rgba(52,30,36,.35)}
+.face.b p{font-family:var(--serif);font-weight:500;font-size:clamp(1.05rem,1.8vw,1.5rem);line-height:1.2;font-variation-settings:"opsz" 72}
+.face.b small{display:block;margin-top:.8em;font-family:var(--sans);font-weight:800;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rosa-esc)}
+
+/* ====== PROCESSO ====== */
+.proc{background:var(--creme-2)}
+.steps{margin-top:clamp(40px,8vh,90px);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,5vw,80px)}
+@media (max-width:820px){.steps{grid-template-columns:1fr;gap:56px}}
+.step .n{font-family:var(--serif);font-weight:800;font-size:clamp(7rem,15vw,13rem);line-height:.8;color:var(--rosa);transform-origin:0 100%;
+  font-variation-settings:"opsz" 144;will-change:transform,opacity}
+.step .bar{margin:22px 0 18px;height:14px;border-radius:4px;transform-origin:0 50%;
+  background:repeating-linear-gradient(0deg,var(--rosa-esc) 0 2px,transparent 2px 4px);opacity:.75}
+.step h3{font-family:var(--serif);font-weight:600;font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.1;font-variation-settings:"opsz" 72}
+.step p{margin-top:.5em;max-width:28ch;color:rgba(52,30,36,.85)}
+
+/* ====== GALERIA ====== */
+.gal{background:var(--creme);overflow:clip}
+.cols{display:flex;gap:clamp(10px,1.6vw,24px);margin-top:clamp(36px,6vh,72px);align-items:flex-start}
+.col{flex:1;display:flex;flex-direction:column;gap:clamp(10px,1.6vw,24px);will-change:transform}
+.col figure{border-radius:14px;overflow:hidden;background:var(--creme-2);box-shadow:0 14px 24px -14px rgba(52,30,36,.45)}
+.col img{width:100%;height:100%;object-fit:cover}
+.gal{padding-bottom:clamp(30px,6vh,70px)}
+.gal .pad{height:0}
+
+/* ====== CONFIANCA ====== */
+.trust{background:var(--rosa);color:var(--creme);overflow:hidden;padding:clamp(26px,5vh,48px) 0;white-space:nowrap}
+.trust .run{display:inline-flex;will-change:transform}
+.trust span{font-family:var(--serif);font-weight:560;font-size:clamp(1.5rem,3.4vw,2.8rem);padding:0 .6em;display:inline-flex;align-items:center;gap:1.2em;font-variation-settings:"opsz" 72}
+.trust span::after{content:"";width:.5em;height:.5em;border-radius:50%;background:var(--ouro);display:block}
+
+/* ====== FECHA ====== */
+#close{background:var(--creme-2)}
+.close-copy{position:absolute;z-index:4;left:0;right:0;top:calc(58px + clamp(24px,7vh,80px));text-align:center;padding:0 var(--gut)}
+.close-copy h2{font-size:clamp(2.2rem,6vw,5.4rem)}
+.close-copy .c{display:inline-block}
+.close-copy .w{display:inline-block;white-space:nowrap}
+
+.cta{background:var(--rosa-esc);color:var(--creme);text-align:center;padding:clamp(70px,12vh,140px) var(--gut) 40px}
+.cta p.big{font-family:var(--serif);font-weight:500;font-size:clamp(1.3rem,2.6vw,2rem);max-width:24ch;margin:0 auto;line-height:1.2;font-variation-settings:"opsz" 72}
+.btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:34px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;font-size:1.05rem;padding:16px 30px;border-radius:99px;transition:transform .2s,background .2s,color .2s}
+.btn.p{background:var(--creme);color:var(--rosa-esc)}
+.btn.p:hover{background:var(--ouro);color:var(--tinta);transform:translateY(-2px)}
+.btn.s{border:2px solid var(--creme);color:var(--creme)}
+.btn.s:hover{background:var(--creme);color:var(--rosa-esc);transform:translateY(-2px)}
+footer{margin-top:clamp(60px,10vh,110px);font-size:.85rem;opacity:.85}
+
+@media (prefers-reduced-motion:reduce){
+  .btn{transition:none}
+}
+
+/* ====== LOJA (produtos e botões Buy now do site no ar) ====== */
+.shop{background:var(--creme);padding:clamp(60px,10vh,110px) var(--gut) clamp(50px,8vh,90px);--rose:#C8325F;--rose2:#DC4C76;--rose3:#9C2248;--wine:#6E1631}
+.shop .wrap{max-width:1120px;margin:0 auto}
+.shop .head2{text-align:center}
+.shop .head2 h2{font-size:clamp(2.1rem,5vw,4rem);margin:0}
+.shop .xmas{display:inline-block;margin-top:18px;background:#1f6b3a;color:#fff;font-weight:800;font-size:.9rem;padding:9px 16px;border-radius:99px;line-height:1.35}
+.shop nav{display:flex;gap:8px;overflow-x:auto;padding:22px 0 6px;scrollbar-width:none;justify-content:flex-start}
+@media (min-width:900px){.shop nav{justify-content:center;flex-wrap:wrap}}
+.shop nav a{flex:0 0 auto;text-decoration:none;color:var(--rosa-esc);border:2px solid var(--rosa);padding:7px 14px;border-radius:99px;font-weight:800;font-size:.88rem;background:#fff}
+.shop nav a:hover{background:var(--rosa);color:#fff}
+.shop section{scroll-margin-top:70px}
+.shop h2{font-size:clamp(1.6rem,3vw,2.4rem);margin:clamp(34px,6vh,60px) 0 14px;color:var(--tinta)}
+.shop h3{font-family:var(--serif);font-weight:600;font-size:1.05rem;line-height:1.2;color:var(--tinta)}
+.shop .note{font-size:.88rem;color:#6b5a61;margin:-4px 0 14px;max-width:70ch}
+.shop .note a,.shop .sub a{color:var(--rosa-esc);font-weight:700}
+.shop .badge{display:inline-block;align-self:flex-start;background:var(--rosa);color:#fff;font-weight:800;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:99px;margin-bottom:8px}
+.shop .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (min-width:760px){.shop .grid{grid-template-columns:repeat(3,1fr);gap:18px}}
+@media (min-width:1050px){.shop .grid{grid-template-columns:repeat(4,1fr)}}
+.shop .card{position:static;left:auto;bottom:auto;width:auto;margin:0;padding:0;transform:none;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 24px -14px rgba(52,30,36,.45);display:flex;flex-direction:column}
+.shop .card img{border-radius:0;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#fff4e6}
+.shop #sets .card img{aspect-ratio:1/1}
+.shop .info{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
+.shop .sub{font-size:.82rem;color:#6b5a61;margin-top:4px;flex:1;line-height:1.4}
+.shop .row{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.shop .price{font-weight:800;color:var(--rosa-esc);font-size:1.2rem}
+.shop .buy{display:block;text-align:center;background:var(--rosa);color:#fff;text-decoration:none;font-weight:800;font-size:.95rem;padding:11px 12px;border-radius:12px;min-height:44px;transition:background .2s}
+.shop .buy:hover{background:var(--rosa-esc)}
+.shop .card.wide{grid-column:1/-1}
+.shop .card.wide .row{flex-direction:row;gap:10px}
+.shop .card.wide .buy{flex:1}
+.shop .featured{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 14px 30px -16px rgba(160,32,72,.55);border:3px solid var(--ouro);margin-top:22px;display:grid}
+.shop .featured img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#fff4e6}
+.shop .featured .info{padding:18px 20px 20px;justify-content:center}
+.shop .featured h3{font-size:clamp(1.4rem,2.6vw,2rem)}
+.shop .featured .sub{flex:0;font-size:.95rem}
+.shop .featured .row{flex-direction:row;align-items:center;justify-content:space-between;margin-top:18px}
+.shop .featured .price{font-size:1.7rem}
+.shop .featured .price small{font-size:.8rem;font-weight:600;opacity:.75}
+.shop .featured .buy{font-size:1.05rem;padding:14px 26px}
+.shop .featured .price small,.shop .featured .buy{white-space:nowrap}
+@media (max-width:480px){.shop .featured .price{font-size:1.45rem}.shop .featured .buy{padding:12px 18px;font-size:1rem}}
+@media (min-width:760px){.shop .featured{grid-template-columns:1fr 1fr}.shop .featured img{height:100%}}
+.shop .kit img{aspect-ratio:4/3;object-fit:cover}
+.shop .kit .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.shop .kit .thumbs img{border-radius:8px;aspect-ratio:4/3;object-fit:cover}
+.shop .kit details{margin-top:12px;font-size:.88rem;color:#4a3a41}
+.shop .kit summary{cursor:pointer;font-weight:800;color:var(--rosa-esc)}
+.shop .kit ul{margin:8px 0 0 18px;line-height:1.45}
+.shop .kit .fine{font-size:.75rem;color:#6b5a61;margin-top:10px}
+.shop .models img{aspect-ratio:4/3;object-fit:cover}
+.shop .models .thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:12px}
+.shop .models .thumbs a{text-align:center;text-decoration:none;color:var(--tinta);font-size:.7rem;font-weight:800;line-height:1.25}
+.shop .models .thumbs img{border-radius:8px;aspect-ratio:4/3;object-fit:cover;margin-bottom:4px}
+.shop .secure{margin-top:28px;text-align:center;font-size:.8rem;color:#6b5a61}
+.top nav.tl{display:flex;gap:8px;align-items:center}
+.top a.shopbtn{font-weight:800;font-size:.9rem;text-decoration:none;color:var(--creme);background:var(--rosa);padding:9.5px 16px;border-radius:99px}
+.top a.shopbtn:hover{background:var(--rosa-esc)}
+
+
+/* ====== v11: reparo (peso, plano B, primeira tela, shop, celular) ====== */
+.top{background:var(--creme);backdrop-filter:none;-webkit-backdrop-filter:none}
+.top nav.tl{display:flex;gap:6px;align-items:center}
+.top nav.tl a{font-weight:800;font-size:.9rem;text-decoration:none;white-space:nowrap}
+.top a.custom{color:var(--rosa-esc);padding:8px 10px}
+.top a.custom:hover{text-decoration:underline}
+.top a.etsy{display:inline-block;padding:7px 12px}
+@media (max-width:480px){.top a.etsy .x{display:none}.top nav.tl{gap:2px}.top a.shopbtn{padding:8px 14px}}
+.eyebrow{font-size:.8125rem}
+.counter{font-size:.8125rem}
+.face.b small{font-size:.8125rem}
+.shop .badge{font-size:.8125rem;border-radius:12px}
+.shop .kit .fine{font-size:.8125rem}
+.shop .models .thumbs a{font-size:.8125rem}
+.shop .secure{font-size:.875rem}
+.shop .note,.shop nav a{font-size:.9rem}
+html{scroll-padding-top:62px}
+
+/* abertura: capa + chamada */
+.chamber{background:#1d1216}
+.chamber .cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+@media (max-aspect-ratio:1/1){.chamber .cover{object-position:50% 62%}}
+.chamber canvas{z-index:1}
+.chamber::after{z-index:2;background:linear-gradient(180deg,rgba(29,18,22,.82) 0%,rgba(29,18,22,.55) 30%,rgba(29,18,22,0) 52%),linear-gradient(0deg,rgba(29,18,22,.92) 0,rgba(29,18,22,.7) 260px,rgba(29,18,22,0) 440px),radial-gradient(ellipse at 50% 70%,rgba(29,18,22,0) 35%,rgba(29,18,22,.55) 100%)}
+.herolead{text-align:center}
+.lead-line{font-family:var(--serif);font-weight:500;font-size:clamp(1.1rem,1.9vw,1.5rem);line-height:1.25;max-width:34ch;margin:0 auto;font-variation-settings:"opsz" 72}
+.trust-badge{display:inline-block;margin-top:.9em;padding:.45em 1.1em;border-radius:99px;font-weight:800;font-size:.8125rem;letter-spacing:.03em;line-height:1.35}
+.lead-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:16px}
+.herolead .btn{padding:13px 26px;font-size:1rem;text-align:center}
+@media (max-width:480px){.lead-btns{flex-direction:column;align-items:center}.herolead .btn{width:min(100%,320px)}}
+.static-box{display:none;margin:0 auto;width:min(58vw,280px)}
+.static-box img{width:100%;height:auto}
+.skip{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:60;background:var(--creme);color:var(--rosa-esc);
+  font-weight:800;font-size:.9375rem;text-decoration:none;padding:10px 20px;border-radius:99px;border:2px solid var(--rosa-esc);box-shadow:0 8px 20px -8px rgba(0,0,0,.5);
+  transition:opacity .25s,visibility .25s;white-space:nowrap}
+.skip:hover{background:var(--rosa-esc);color:var(--creme)}
+.skip.gone{opacity:0;visibility:hidden;pointer-events:none}
+
+/* modo animado (.anim): layout fixo da abertura */
+.anim .hero-copy{opacity:0;visibility:hidden}
+.anim .herolead{position:absolute;z-index:8;left:0;right:0;bottom:calc(66px + env(safe-area-inset-bottom));padding:0 var(--gut);color:var(--creme)}
+.anim .lead-line{text-shadow:0 2px 18px rgba(0,0,0,.5)}
+.anim .trust-badge{background:rgba(29,18,22,.6);border:1px solid rgba(245,158,11,.5);color:#FBD38D}
+
+/* plano B / movimento reduzido (sem .anim): tudo estatico e visivel */
+html:not(.anim) .chamber,html:not(.anim) .print-copy,html:not(.anim) [data-box],html:not(.anim) .skip,html:not(.anim) .lead-line{display:none}
+html:not(.anim) .stage{height:auto;overflow:visible}
+html:not(.anim) #hero{padding:calc(58px + clamp(26px,6vh,56px)) var(--gut) 8px;text-align:center}
+html:not(.anim) .hero-copy{position:relative;top:auto;left:auto;right:auto;padding:0;pointer-events:auto}
+html:not(.anim) .herolead{position:relative;color:var(--tinta);margin-top:22px}
+html:not(.anim) .trust-badge{background:var(--creme-2);border:1px solid rgba(160,32,72,.35);color:var(--rosa-esc)}
+html:not(.anim) .herolead .btn.p{background:var(--rosa);color:#fff}
+html:not(.anim) .herolead .btn.p:hover{background:var(--rosa-esc);color:#fff}
+html:not(.anim) .herolead .btn.s{border-color:var(--rosa-esc);color:var(--rosa-esc)}
+html:not(.anim) .herolead .btn.s:hover{background:var(--rosa-esc);color:var(--creme)}
+html:not(.anim) .static-box{display:block;margin-top:34px}
+html:not(.anim) #close{padding:70px var(--gut) 10px;text-align:center}
+html:not(.anim) .close-copy{position:relative;top:auto;padding:0}
+html:not(.anim) .flips{perspective:none}
+html:not(.anim) .flip{aspect-ratio:auto;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;box-shadow:0 18px 30px -18px rgba(52,30,36,.5)}
+html:not(.anim) .face{position:relative;inset:auto;border-radius:0;backface-visibility:visible;-webkit-backface-visibility:visible}
+html:not(.anim) .face.f{min-height:150px;box-shadow:none}
+html:not(.anim) .face.b{transform:none;border:0;flex:1;box-shadow:none}
+html:not(.anim) .trust{white-space:normal;text-align:center}
+html:not(.anim) .trust .run{display:flex;flex-wrap:wrap;justify-content:center;transform:none!important}
+html:not(.anim) .trust span[aria-hidden]{display:none}
+html:not(.anim) .col{transform:none!important}
+
+/* personalizados = links */
+a.flip{display:block;color:inherit;text-decoration:none}
+a.flip:focus-visible{outline:3px solid var(--ouro);outline-offset:4px}
+.face.b small::after{content:" \2192"}
+
+/* favoritos (index) e pagina shop */
+.shop .fav .sub{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;flex:0 1 auto;margin-bottom:auto}
+.shop .fav .row{margin-top:auto;padding-top:12px}
+.shop .fav .info{justify-content:flex-start}
+.seeall{margin-top:30px;text-align:center}
+.btn.rose{background:var(--rosa);color:#fff}
+.btn.rose:hover{background:var(--rosa-esc);transform:translateY(-2px)}
+.xmas-off .xmas,.xmas-off .s-xmas,html:not(.xmas-off) .s-ever{display:none}
+.etsy-link{margin-top:22px;font-size:.9375rem}.etsy-link a{color:var(--creme);opacity:.85;text-underline-offset:3px}.etsy-link a:hover{opacity:1}
+h1.pg{font-family:var(--serif);font-weight:560;font-size:clamp(2.1rem,5vw,4rem);line-height:1.05;letter-spacing:-.02em;font-variation-settings:"opsz" 144}
+h1.pg em{font-style:normal;color:var(--rosa)}
+.shop.page{padding-top:calc(58px + clamp(30px,6vh,60px))}
+.shop #shop-intro{max-width:46ch;margin:14px auto 0;color:#6b5a61;font-size:1rem}
+.navwrap{position:relative}
+.navwrap::after{content:"";position:absolute;top:0;right:0;bottom:0;width:44px;pointer-events:none;background:linear-gradient(90deg,rgba(255,246,236,0),var(--creme) 85%);transition:opacity .2s}
+.navwrap.end::after{opacity:0}
+@media (min-width:900px){.navwrap::after{display:none}}
+
+/* rodape de verdade */
+footer.site{margin:0;opacity:1;background:var(--tinta);color:var(--creme);padding:clamp(40px,7vh,70px) var(--gut) 30px;font-size:.9375rem}
+footer.site .cols2{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(24px,5vw,72px);max-width:1120px;margin:0 auto}
+@media (max-width:760px){footer.site .cols2{grid-template-columns:1fr}}
+footer.site h2{font-family:var(--serif);font-weight:600;font-size:1.3rem;margin:0 0 .5em;color:var(--creme);letter-spacing:0}
+footer.site .where{margin:0 0 .8em;color:rgba(255,246,236,.88)}
+footer.site ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px}
+footer.site a{color:#F4B8C8;font-weight:700}
+footer.site a:hover{color:#fff}
+footer.site #returns p{max-width:60ch;color:rgba(255,246,236,.88)}
+footer.site .fine2{max-width:1120px;margin:30px auto 0;padding-top:18px;border-top:1px solid rgba(255,246,236,.18);display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;color:rgba(255,246,236,.8);font-size:.875rem}
+#returns{scroll-margin-top:70px}
+
+/* product details (AI-readable specs) */
+details.pdetails{margin-top:10px;font-size:.86rem;color:#4a3a41;border-top:1px dashed rgba(52,30,36,.18);padding-top:8px}
+details.pdetails summary{cursor:pointer;font-weight:800;color:var(--rosa-esc)}
+details.pdetails p{margin:8px 0 6px}
+details.pdetails ul{margin:0;padding-left:18px}
+details.pdetails li{margin:3px 0}
+
+.infopage{max-width:820px;margin:0 auto;padding:calc(58px + clamp(30px,6vh,60px)) var(--gut) 60px}
+.infopage h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.5rem,3vw,2.1rem);margin:2em 0 .5em;letter-spacing:0}
+.infopage h3{font-size:1.05rem;margin:1.4em 0 .3em}
+.infopage p,.infopage li{font-size:1rem;line-height:1.6;color:#4a3a41}
+.infopage ul{padding-left:20px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Joyia Box 3D?","acceptedAnswer":{"@type":"Answer","text":"Joyia Box 3D is a small studio in Forney, Texas that 3D prints Christmas and faith decor and gifts. Pieces are made to order and sold here and on Etsy (JoyiaBox3D)."}},{"@type":"Question","name":"What are the pieces made of?","acceptedAnswer":{"@type":"Answer","text":"3D printed PLA, a plant-based plastic, finished by hand. The Christmas Stocking Holder is 3D printed in PETG, which handles everyday indoor warmth better than PLA."}},{"@type":"Question","name":"How long does an order take?","acceptedAnswer":{"@type":"Answer","text":"Everything is made to order. Processing takes 3–5 business days, then your order ships with USPS Ground Advantage, with tracking."}},{"@type":"Question","name":"How much is shipping?","acceptedAnswer":{"@type":"Answer","text":"Shipping is free anywhere in the US, including Alaska and Hawaii, and already included in the price. We ship to US addresses only."}},{"@type":"Question","name":"Can I get my order by Christmas?","acceptedAnswer":{"@type":"Answer","text":"Order by Dec 17 for Christmas delivery."}},{"@type":"Question","name":"Can I pick up my order?","acceptedAnswer":{"@type":"Answer","text":"Yes. Local pickup in Forney, TX: Monday to Saturday, 9am–12pm and 4pm–7pm. Message us on Instagram (@joyiabox3d) to arrange it."}},{"@type":"Question","name":"What colors are available?","acceptedAnswer":{"@type":"Answer","text":"Each piece is made in the colors shown in its photos. Pieces can also be made to order in red, blue, yellow and pink: message us on Instagram before ordering to request one."}},{"@type":"Question","name":"Can I personalize or customize a piece?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. We do not offer custom or personalized pieces right now. Our sets let you choose from the pieces listed on each set."}},{"@type":"Question","name":"What is included with the lamps and tea light holders?","acceptedAnswer":{"@type":"Answer","text":"The Nativity Stable Lamp, Open Book Nativity Lamp, Christmas Angel Tea Light Holder and Christmas House Tea Light Holder each come with an LED light. The Ribbed Tea Light Holder also comes with an LED tea light."}},{"@type":"Question","name":"Which Mini Jesus models are available?","acceptedAnswer":{"@type":"Answer","text":"Classic, Sacred Heart (holding a red heart), Good Shepherd (with a little lamb), Red Sash and Heart in Hand. You can add an optional mini rocking chair."}},{"@type":"Question","name":"Is an item out of stock?","acceptedAnswer":{"@type":"Answer","text":"Every piece is made to order, so you can order it any time. Processing is still 3–5 business days."}},{"@type":"Question","name":"How do I care for my piece?","acceptedAnswer":{"@type":"Answer","text":"Dust gently with a soft, dry cloth. Do not wash. Keep away from high heat (like a hot car) and open flames. Use LED tea lights only."}},{"@type":"Question","name":"Are these toys?","acceptedAnswer":{"@type":"Answer","text":"No. They are decorative pieces for indoor use. Please keep them away from small children and pets."}},{"@type":"Question","name":"What is your return policy?","acceptedAnswer":{"@type":"Answer","text":"We accept returns within 14 days of delivery. Items must be unused and in original condition. Message us on Instagram to start a return. If an item arrives damaged or we made a mistake, send a photo and we will replace it or refund you."}},{"@type":"Question","name":"How do I pay?","acceptedAnswer":{"@type":"Answer","text":"Secure checkout by Stripe."}}]}</script>
+</head>
+<body>
+<header class="top">
+  <a href="index.html" aria-label="Joyia Box 3D, home"><img src="media/marca/logo-128.png" alt="Joyia Box 3D" width="41" height="42"></a>
+  <nav class="tl" aria-label="Main"><a class="shopbtn" href="shop.html">Shop</a></nav>
+</header>
+<main>
+<section class="infopage"><h1 class="pg">Frequently asked <em>questions</em></h1>
+<h3>What is Joyia Box 3D?</h3><p>Joyia Box 3D is a small studio in Forney, Texas that 3D prints Christmas and faith decor and gifts. Pieces are made to order and sold here and on Etsy (JoyiaBox3D).</p>
+<h3>What are the pieces made of?</h3><p>3D printed PLA, a plant-based plastic, finished by hand. The Christmas Stocking Holder is 3D printed in PETG, which handles everyday indoor warmth better than PLA.</p>
+<h3>How long does an order take?</h3><p>Everything is made to order. Processing takes 3–5 business days, then your order ships with USPS Ground Advantage, with tracking.</p>
+<h3>How much is shipping?</h3><p>Shipping is free anywhere in the US, including Alaska and Hawaii, and already included in the price. We ship to US addresses only.</p>
+<h3>Can I get my order by Christmas?</h3><p>Order by Dec 17 for Christmas delivery.</p>
+<h3>Can I pick up my order?</h3><p>Yes. Local pickup in Forney, TX: Monday to Saturday, 9am–12pm and 4pm–7pm. Message us on Instagram (@joyiabox3d) to arrange it.</p>
+<h3>What colors are available?</h3><p>Each piece is made in the colors shown in its photos. Pieces can also be made to order in red, blue, yellow and pink: message us on Instagram before ordering to request one.</p>
+<h3>Can I personalize or customize a piece?</h3><p>Not at the moment. We do not offer custom or personalized pieces right now. Our sets let you choose from the pieces listed on each set.</p>
+<h3>What is included with the lamps and tea light holders?</h3><p>The Nativity Stable Lamp, Open Book Nativity Lamp, Christmas Angel Tea Light Holder and Christmas House Tea Light Holder each come with an LED light. The Ribbed Tea Light Holder also comes with an LED tea light.</p>
+<h3>Which Mini Jesus models are available?</h3><p>Classic, Sacred Heart (holding a red heart), Good Shepherd (with a little lamb), Red Sash and Heart in Hand. You can add an optional mini rocking chair.</p>
+<h3>Is an item out of stock?</h3><p>Every piece is made to order, so you can order it any time. Processing is still 3–5 business days.</p>
+<h3>How do I care for my piece?</h3><p>Dust gently with a soft, dry cloth. Do not wash. Keep away from high heat (like a hot car) and open flames. Use LED tea lights only.</p>
+<h3>Are these toys?</h3><p>No. They are decorative pieces for indoor use. Please keep them away from small children and pets.</p>
+<h3>What is your return policy?</h3><p>We accept returns within 14 days of delivery. Items must be unused and in original condition. Message us on Instagram to start a return. If an item arrives damaged or we made a mistake, send a photo and we will replace it or refund you.</p>
+<h3>How do I pay?</h3><p>Secure checkout by Stripe.</p>
+<p style="margin-top:2em"><a href="policies.html">Shipping, returns and care policies</a> · <a href="shop.html">Shop</a></p></section>
+</main>
+
+<footer class="site" id="footer">
+  <div class="cols2">
+    <div>
+      <h2>Joyia Box 3D</h2>
+      <p class="where">3D printed in Forney, Texas</p>
+      <ul><li><a href="shop.html">Shop</a></li><li><a href="https://www.etsy.com/shop/JoyiaBox3D" target="_blank" rel="noopener">Also on Etsy</a></li><li><a href="https://instagram.com/joyiabox3d" target="_blank" rel="noopener">Instagram</a></li><li><a href="faq.html">FAQ</a></li><li><a href="policies.html">Policies</a></li><li><a href="shop.html#returns">Returns</a></li></ul>
+    </div>
+    <div id="returns">
+      <h2>Returns</h2>
+      <p>We accept returns within 14 days of delivery. Items must be unused and in original condition. Message us on Instagram to start a return. If an item arrives damaged or we made a mistake, send a photo and we will replace it or refund you.</p>
+    </div>
+  </div>
+  <div class="fine2"><span>Secure checkout by Stripe &middot; Free shipping anywhere in the US, including Alaska and Hawaii</span><span>&copy; 2026 Joyia Box 3D</span></div>
+</footer>
+<script>
+(function(){
+  var nav = document.querySelector('.shop nav'); if (!nav) return;
+  var wrap = document.createElement('div'); wrap.className = 'navwrap'; nav.parentNode.insertBefore(wrap, nav); wrap.appendChild(nav);
+  function upd(){ wrap.classList.toggle('end', nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 4); }
+  nav.addEventListener('scroll', upd, {passive:true}); window.addEventListener('resize', upd); upd();
+})();
+</script>
+</body>
+</html>
