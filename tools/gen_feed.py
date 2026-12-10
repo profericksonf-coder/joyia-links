@@ -188,7 +188,7 @@ footer{{text-align:center;padding:24px;font-size:.9rem;opacity:.8}}
 <section class="details"><h2>Product details</h2>{det}</section>
 <section class="more"><h2>More from Joyia Box 3D</h2><ul>__MORE__</ul></section>
 </main>
-<footer>© Joyia Box 3D · Forney, Texas · <a href="https://www.etsy.com/shop/JoyiaBox3D">Etsy shop</a> · <a href="https://www.instagram.com/joyiabox3d">Instagram</a></footer>
+<footer>© Joyia Box 3D · Forney, Texas · <a href="https://www.etsy.com/shop/JoyiaBox3D">Etsy shop</a> · <a href="https://www.instagram.com/joyiabox3d">Instagram</a> · <a href="/privacy.html">Privacy</a></footer>
 <script>
 (function(){{var o=new URLSearchParams(location.search).get("option");if(o){{var e=document.getElementById(o);if(e)e.classList.add("sel");}}}})();
 </script>
@@ -264,7 +264,7 @@ for r in oai:
 csv_s = buf.getvalue()
 
 # ---------- sitemap ----------
-urls = [("/", "weekly", "1.0"), ("/shop.html", "weekly", "0.9"), ("/faq.html", "monthly", "0.5"), ("/policies.html", "monthly", "0.5")]
+urls = [("/", "weekly", "1.0"), ("/shop.html", "weekly", "0.9"), ("/faq.html", "monthly", "0.5"), ("/policies.html", "monthly", "0.5"), ("/privacy.html", "monthly", "0.3")]
 urls += [(f"/p/{p['sku']}.html", "weekly", "0.8") for p in products]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for u, cf, pr in urls: sm.append(f"  <url>\n    <loc>{BASE}{u}</loc>\n    <changefreq>{cf}</changefreq>\n    <priority>{pr}</priority>\n  </url>")

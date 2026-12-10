@@ -10,7 +10,7 @@ fi
 rm -rf public && mkdir -p public/img
 cp src/index.html src/shop.html public/
 cp src/robots.txt public/
-for f in faq.html policies.html thank-you.html track.js llms.txt products.xml products.tsv products-openai.csv products-openai.jsonl; do [ -f src/$f ] && cp src/$f public/; done
+for f in faq.html policies.html thank-you.html privacy.html track.js llms.txt products.xml products.tsv products-openai.csv products-openai.jsonl; do [ -f src/$f ] && cp src/$f public/; done
 [ -d src/p ] && cp -R src/p public/p
 cp src/sitemap.xml public/
 for b in assets/bundle*.txt; do
@@ -23,3 +23,11 @@ done
 cp -R media public/media
 cp extra-img/* public/img/
 ls -la public public/img
+# Verification files (Google Search Console / Merchant Center, Bing Webmaster Tools), if present.
+# They can be placed in the repo root or in src/.
+for pat in "google*.html" "BingSiteAuth.xml"; do
+  for f in $pat src/$pat; do
+    [ -f "$f" ] && cp "$f" "public/$(basename "$f")"
+  done
+done
+ls public | grep -E '^(google.*.html|BingSiteAuth.xml|privacy.html)$' || true
