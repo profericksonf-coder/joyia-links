@@ -5,6 +5,7 @@
 - [All products](https://joyiabox3d.com/shop.html): prices, what is included, sizes, materials, colors and checkout links.
 - [FAQ](https://joyiabox3d.com/faq.html) · [Shipping, returns & care](https://joyiabox3d.com/policies.html)
 - [Etsy shop](https://www.etsy.com/shop/JoyiaBox3D): same products on Etsy.
+- [Product feed (Google/Bing RSS)](https://joyiabox3d.com/products.xml) · [TSV](https://joyiabox3d.com/products.tsv) · [OpenAI/ChatGPT CSV](https://joyiabox3d.com/products-openai.csv) · [JSONL](https://joyiabox3d.com/products-openai.jsonl): every product with price, availability, shipping and images. Each product also has its own page at https://joyiabox3d.com/p/<product-id>.html.
 
 ## Products
 - [Christmas Stocking Holder – Santa, Snowman, Gingerbread or Tree](https://joyiabox3d.com/shop.html#p-stocking-holder) — Single holder: $24.99 / Set of 4: $89.99. Size: Santa holder: about 4.21 in (10.7 cm) tall, without the hook; about 2.18 in (5.5 cm) wide; The other characters are a similar size
