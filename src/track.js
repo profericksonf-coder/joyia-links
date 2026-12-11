@@ -6,7 +6,7 @@
 (function () {
   var GA_ID = 'G-38T98X9K11';
   var PIXEL_ID = '1020755041107624';
-  var CLARITY_ID = ''; // paste the Microsoft Clarity project ID here (free); empty = not loaded
+  var CLARITY_ID = 'zrm3pw5wtf'; // Microsoft Clarity project ID; empty = not loaded
 
   var gaOk = /^G-[A-Z0-9]{6,14}$/.test(GA_ID);
   var pxOk = /^[0-9]{10,20}$/.test(PIXEL_ID);
