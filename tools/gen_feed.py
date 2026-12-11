@@ -21,7 +21,6 @@ DOLLAR = "\u0024"
 CAT = {  # slug -> (Google product category id, path)
  "stocking-holder": (5990, "Home & Garden > Decor > Seasonal & Holiday Decorations > Holiday Stocking Hangers"),
  "elf-props-kit": (596, "Home & Garden > Decor > Seasonal & Holiday Decorations"),
- "christmas-mini-decor-set": (596, "Home & Garden > Decor > Seasonal & Holiday Decorations"),
  "christmas-gift-box-decor-set": (596, "Home & Garden > Decor > Seasonal & Holiday Decorations"),
  "merry-christmas-script-sign": (708, "Home & Garden > Decor > Decorative Plaques"),
  "japandi-ribbed-oval-tray": (6456, "Home & Garden > Decor > Decorative Trays"),
@@ -48,8 +47,6 @@ TITLE_OVERRIDE = {
  ("stocking-holder", "Set of 4"): "Christmas Stocking Holder – Set of 4",
  ("nativity-faith-set", "Pick 2"): "Nativity and Faith Decor Set – Pick 2",
  ("nativity-faith-set", "Pick 3"): "Nativity and Faith Decor Set – Pick 3",
- ("christmas-mini-decor-set", "Pick 2"): "Christmas Mini Decor Set (Tiered Tray Decor) – Pick 2",
- ("christmas-mini-decor-set", "Pick 3"): "Christmas Mini Decor Set (Tiered Tray Decor) – Pick 3",
  ("mini-jesus", "Mini Jesus"): "Mini Jesus Figurine – 5 Models",
  ("mini-jesus", "Mini Jesus + rocking chair"): "Mini Jesus Figurine – 5 Models, with Rocking Chair",
 }
