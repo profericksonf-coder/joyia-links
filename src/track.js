@@ -1,11 +1,10 @@
 /* Joyia Box 3D measurement (Google Analytics 4 + Meta Pixel).
-   Both IDs are intentionally EMPTY until the real ones exist. While empty, this file loads nothing
-   and sends nothing. Paste the real IDs below and push: that is the only change needed.
+   Live since 11 Dec 2026. If an ID is emptied, that tag stops loading.
    GA4 Measurement ID: looks like G-XXXXXXXXXX  (GA4 > Admin > Data streams > Web)
    Meta Pixel ID: 15-16 digits (Meta Events Manager > Data sources > Pixel) */
 (function () {
-  var GA_ID = '';     // e.g. 'G-ABC123DEF4'
-  var PIXEL_ID = '';  // e.g. '123456789012345'
+  var GA_ID = 'G-38T98X9K11';
+  var PIXEL_ID = '1020755041107624';
 
   var gaOk = /^G-[A-Z0-9]{6,14}$/.test(GA_ID);
   var pxOk = /^[0-9]{10,20}$/.test(PIXEL_ID);
@@ -42,8 +41,20 @@
 
   // Thank-you page = the order was paid (Stripe redirects here after payment).
   if (/\/thank-you(\.html)?$/.test(w.location.pathname)) {
-    ga('event', 'checkout_complete');
-    fb('trackCustom', 'CheckoutComplete');
+    var q = new URLSearchParams(w.location.search);
+    var sid = q.get('session_id') || '';
+    var val = parseFloat(q.get('value') || q.get('amount') || '');
+    var key = 'jb3d_purchase_' + (sid || 'nosession');
+    var seen = false;
+    try { seen = !!w.sessionStorage.getItem(key); w.sessionStorage.setItem(key, '1'); } catch (e) {}
+    if (!seen) {
+      var gp = { currency: 'USD' };
+      if (sid) gp.transaction_id = sid;
+      if (!isNaN(val)) gp.value = val;
+      ga('event', 'purchase', gp);
+      var fp = { currency: 'USD', value: isNaN(val) ? 0 : val };
+      fb('track', 'Purchase', fp, sid ? { eventID: sid } : undefined);
+    }
   }
 
   // Clicks to Stripe checkout and to Etsy.

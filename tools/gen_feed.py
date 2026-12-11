@@ -40,7 +40,7 @@ CAT = {  # slug -> (Google product category id, path)
 DEFAULT_CAT = (5609, "Home & Garden > Decor > Figurines")
 
 # product -> primary image override (the default first image of the product is used otherwise)
-FEED_EXCLUDE_IMG = {BASE + "/img/kit_elfo_1_v2.webp"}  # AI illustration: kept on the page, not sent in feeds
+FEED_EXCLUDE_IMG = {BASE + "/img/kit_elfo_1_v2.webp", BASE + "/img/g-38da70fd73.webp"}  # AI illustration: kept on the page, not sent in feeds
 PRIMARY_IMG = {"elf-props-kit": "kit_elfo_2.webp"}  # first image is an AI illustration; this one is a real photo
 
 TITLE_OVERRIDE = {
@@ -171,6 +171,7 @@ a.buy:hover{{background:var(--rosa-esc)}}
 footer{{text-align:center;padding:24px;font-size:.9rem;opacity:.8}}
 </style>
 <script type="application/ld+json">{ldp}</script>
+<script src="/track.js" defer></script>
 </head>
 <body>
 <header class="top"><a href="/"><img src="/media/marca/logo-128.png" alt="Joyia Box 3D" width="42" height="42"></a><a href="/shop.html">All products</a></header>
