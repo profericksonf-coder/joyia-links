@@ -54,6 +54,9 @@ TITLE_OVERRIDE = {
  ("mini-jesus", "Mini Jesus + rocking chair"): "Mini Jesus Figurine – 5 Models, with Rocking Chair",
 }
 
+# options kept on the product page but left out of feeds (already sold as a standalone product)
+FEED_SKIP = {("mini-jesus", "Mini Jesus + rocking chair")}  # = standalone mini-jesus-rocking-chair-set
+
 def esc(s): return html.escape(s, quote=True)
 def slugify(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
@@ -84,6 +87,7 @@ for p in products:
     multi = len(offers) > 1
     for o in offers:
         oslug = slugify(o["name"])
+        if (slug, o["name"]) in FEED_SKIP: continue
         link = page_url + (f"?option={oslug}" if multi else "")
         title = TITLE_OVERRIDE.get((slug, o["name"]))
         if not title:
