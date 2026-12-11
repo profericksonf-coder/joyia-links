@@ -1,14 +1,17 @@
-/* Joyia Box 3D measurement (Google Analytics 4 + Meta Pixel).
-   Live since 11 Dec 2026. If an ID is emptied, that tag stops loading.
+/* Joyia Box 3D measurement (Google Analytics 4 + Meta Pixel + Microsoft Clarity).
+   GA4 + Meta Pixel live since 11 Dec 2026. If an ID is emptied, that tag stops loading.
    GA4 Measurement ID: looks like G-XXXXXXXXXX  (GA4 > Admin > Data streams > Web)
-   Meta Pixel ID: 15-16 digits (Meta Events Manager > Data sources > Pixel) */
+   Meta Pixel ID: 15-16 digits (Meta Events Manager > Data sources > Pixel)
+   Clarity Project ID: ~10 lowercase letters/digits (clarity.microsoft.com > Settings > Overview). Empty = Clarity off. */
 (function () {
   var GA_ID = 'G-38T98X9K11';
   var PIXEL_ID = '1020755041107624';
+  var CLARITY_ID = ''; // paste the Microsoft Clarity project ID here (free); empty = not loaded
 
   var gaOk = /^G-[A-Z0-9]{6,14}$/.test(GA_ID);
   var pxOk = /^[0-9]{10,20}$/.test(PIXEL_ID);
-  if (!gaOk && !pxOk) return;
+  var clOk = /^[a-z0-9]{8,12}$/.test(CLARITY_ID);
+  if (!gaOk && !pxOk && !clOk) return;
 
   var w = window, d = document;
 
@@ -36,6 +39,15 @@
     w.fbq('track', 'PageView');
   }
 
+  if (clOk) {
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(w, d, 'clarity', 'script', CLARITY_ID);
+  }
+
+  function cl() { if (clOk && w.clarity) w.clarity.apply(null, arguments); }
   function ga() { if (gaOk && w.gtag) w.gtag.apply(null, arguments); }
   function fb() { if (pxOk && w.fbq) w.fbq.apply(null, arguments); }
 
@@ -57,17 +69,47 @@
     }
   }
 
+  // Product name for an element: the card it sits in, else the page heading.
+  function productOf(el) {
+    var card = el.closest ? el.closest('article.card') : null;
+    var h = card ? card.querySelector('h3') : d.querySelector('h1');
+    var name = h && h.textContent ? h.textContent.replace(/\s+/g, ' ').trim() : (d.title || '');
+    return name.slice(0, 100);
+  }
+
+  // Which products were opened (card photo, gallery or details): once per product per page view.
+  var opened = {};
+  d.addEventListener('click', function (ev) {
+    var t = ev.target;
+    if (!t || !t.closest) return;
+    var card = t.closest('article.card');
+    if (!card || t.closest('a[href]')) return;
+    var name = productOf(card);
+    if (!name || opened[name]) return;
+    opened[name] = 1;
+    ga('event', 'select_item', { item_list_name: 'shop', items: [{ item_name: name }] });
+    fb('track', 'ViewContent', { content_name: name, content_type: 'product' });
+    cl('event', 'view_product');
+    cl('set', 'product', name);
+  }, true);
+
   // Clicks to Stripe checkout and to Etsy.
   d.addEventListener('click', function (ev) {
     var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
     if (!a) return;
     var href = a.getAttribute('href') || '';
     if (href.indexOf('buy.stripe.com') > -1) {
-      ga('event', 'begin_checkout');
-      fb('track', 'InitiateCheckout');
+      var name = productOf(a);
+      ga('event', 'begin_checkout', { currency: 'USD', items: [{ item_name: name }] });
+      ga('event', 'click_buy', { item_name: name });
+      fb('track', 'InitiateCheckout', { content_name: name, currency: 'USD' });
+      cl('set', 'product', name);
+      cl('event', 'click_buy');
     } else if (href.indexOf('etsy.com') > -1) {
-      ga('event', 'click_etsy');
-      fb('trackCustom', 'ClickEtsy');
+      var en = productOf(a);
+      ga('event', 'click_etsy', { item_name: en, link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 40) });
+      fb('trackCustom', 'ClickEtsy', { content_name: en });
+      cl('event', 'click_etsy');
     }
   }, true);
 })();
