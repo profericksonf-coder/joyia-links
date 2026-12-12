@@ -42,6 +42,14 @@ DEFAULT_CAT = (5609, "Home & Garden > Decor > Figurines")
 FEED_EXCLUDE_IMG = {BASE + "/img/kit_elfo_1_v2.webp", BASE + "/img/g-38da70fd73.webp"}  # AI illustration: kept on the page, not sent in feeds
 PRIMARY_IMG = {"elf-props-kit": "kit_elfo_2.webp"}  # first image is an AI illustration; this one is a real photo
 
+# descriptive alt text for product-page thumbnails (default: "<product name> – photo N")
+PAGE_ALT = {
+    BASE + "/img/mini-jesus-rocking-chair-heart-group.webp": "Mini Jesus figurines in rocking chairs making heart hands",
+    BASE + "/img/mini-jesus-rocking-chair-heart-hand.webp": "Mini Jesus in rocking chair held in hand to show size",
+}
+# products whose landing page shows every gallery photo as a thumbnail (default caps at photos 2-9)
+PAGE_ALL_THUMBS = {"mini-jesus-rocking-chair-set"}
+
 TITLE_OVERRIDE = {
  ("stocking-holder", "Single holder"): "Christmas Stocking Holder – Single (Santa, Snowman, Gingerbread or Tree)",
  ("stocking-holder", "Set of 4"): "Christmas Stocking Holder – Set of 4",
@@ -108,7 +116,7 @@ for p in products:
     # ---------- landing page ----------
     det = details_block(slug)
     det = re.sub(r"\s(?:class|id)=\"[^\"]*\"", "", det)
-    thumbs = "".join(f'<a href="{esc(i)}" target="_blank" rel="noopener"><img src="{esc(i)}" alt="{esc(p["name"])} – photo {n}" loading="lazy" width="120" height="120"></a>' for n, i in enumerate(imgs[1:9], 2))
+    thumbs = "".join(f'<a href="{esc(i)}" target="_blank" rel="noopener"><img src="{esc(i)}" alt="{esc(PAGE_ALT.get(i, p["name"] + " – photo " + str(n)))}" loading="lazy" width="120" height="120"></a>' for n, i in enumerate(imgs[1:] if slug in PAGE_ALL_THUMBS else imgs[1:9], 2))
     buys = "".join(
         f'<div class="row" id="{slugify(o["name"])}"><span class="price">{DOLLAR}{float(o["price"]):.2f} <small>{esc(o["name"])}</small></span>'
         f'<a class="buy" href="{esc(o["url"])}" rel="noopener">Buy now – {DOLLAR}{float(o["price"]):.2f}</a></div>' for o in offers)
