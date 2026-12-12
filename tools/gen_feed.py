@@ -62,6 +62,13 @@ TITLE_OVERRIDE = {
 # options kept on the product page but left out of feeds (already sold as a standalone product)
 FEED_SKIP = {("mini-jesus", "Mini Jesus + rocking chair")}  # = standalone mini-jesus-rocking-chair-set
 
+# SEO (11/12/2026): product page titles and meta descriptions mention 3D printed + Forney, TX
+SEO_TITLE_SUFFIX = " | 3D Printed, Forney TX | Joyia Box 3D"
+def seo_desc(name, short, lowp):
+    d = f"{name}: 3D printed in Forney, TX. {short}. From {DOLLAR}{lowp:.2f}, free US shipping or local pickup in Forney."
+    if len(d) > 160: d = f"{name}: 3D printed in Forney, TX. From {DOLLAR}{lowp:.2f}, free US shipping or local pickup in Forney."
+    return d
+
 def esc(s): return html.escape(s, quote=True)
 def slugify(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
@@ -139,11 +146,11 @@ for p in products:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(p["name"])} | Joyia Box 3D</title>
-<meta name="description" content="{esc(short)}. From {DOLLAR}{lowp:.2f}, free US shipping.">
+<title>{esc(p["name"])}{SEO_TITLE_SUFFIX}</title>
+<meta name="description" content="{esc(seo_desc(p["name"], short, lowp))}">
 <link rel="canonical" href="{page_url}">
 <meta property="og:type" content="product"><meta property="og:url" content="{page_url}">
-<meta property="og:title" content="{esc(p["name"])} | Joyia Box 3D">
+<meta property="og:title" content="{esc(p["name"])}{SEO_TITLE_SUFFIX}">
 <meta property="og:description" content="{esc(short)}.">
 <meta property="og:image" content="{esc(imgs[0])}">
 <meta property="product:price:amount" content="{lowp:.2f}"><meta property="product:price:currency" content="USD">
@@ -274,10 +281,12 @@ for r in oai:
 csv_s = buf.getvalue()
 
 # ---------- sitemap ----------
+import datetime
+SITEMAP_LASTMOD = datetime.date.today().isoformat()  # build date (Render rebuilds on every push)
 urls = [("/", "weekly", "1.0"), ("/shop.html", "weekly", "0.9"), ("/faq.html", "monthly", "0.5"), ("/policies.html", "monthly", "0.5"), ("/privacy.html", "monthly", "0.3")]
 urls += [(f"/p/{p['sku']}.html", "weekly", "0.8") for p in products]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-for u, cf, pr in urls: sm.append(f"  <url>\n    <loc>{BASE}{u}</loc>\n    <changefreq>{cf}</changefreq>\n    <priority>{pr}</priority>\n  </url>")
+for u, cf, pr in urls: sm.append(f"  <url>\n    <loc>{BASE}{u}</loc>\n    <lastmod>{SITEMAP_LASTMOD}</lastmod>\n    <changefreq>{cf}</changefreq>\n    <priority>{pr}</priority>\n  </url>")
 sm += ["</urlset>", ""]
 
 # ---------- sanity checks ----------
