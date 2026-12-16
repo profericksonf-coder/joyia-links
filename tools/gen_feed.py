@@ -191,6 +191,7 @@ footer{{text-align:center;padding:24px;font-size:.9rem;opacity:.8}}
 </head>
 <body>
 <header class="top"><a href="/"><img src="/media/marca/logo-128.png" alt="Joyia Box 3D" width="42" height="42"></a><a href="/shop.html">All products</a></header>
+<div class="holiday-banner" role="status" style="flex:0 0 100%;width:100%;box-sizing:border-box;background:#1f6b3a;color:#fff;text-align:center;font-weight:700;font-size:.95rem;padding:9px 14px;line-height:1.35">Holiday break: our shop reopens January 4, 2027.</div>
 <main>
 <nav class="crumbs"><a href="/">Joyia Box 3D</a> › <a href="/shop.html">Shop</a> › {esc(p["name"])}</nav>
 <div class="grid">
@@ -205,7 +206,7 @@ footer{{text-align:center;padding:24px;font-size:.9rem;opacity:.8}}
 <section class="details"><h2>Product details</h2>{det}</section>
 <section class="more"><h2>More from Joyia Box 3D</h2><ul>__MORE__</ul></section>
 </main>
-<footer>© Joyia Box 3D · Forney, Texas · <a href="https://www.etsy.com/shop/JoyiaBox3D">Etsy shop</a> · <a href="https://www.instagram.com/joyiabox3d">Instagram</a> · <a href="/privacy.html">Privacy</a></footer>
+<footer>© Joyia Box 3D · Forney, Texas · <a href="https://www.instagram.com/joyiabox3d">Instagram</a> · <a href="/privacy.html">Privacy</a></footer>
 <script>
 (function(){{var o=new URLSearchParams(location.search).get("option");if(o){{var e=document.getElementById(o);if(e)e.classList.add("sel");}}}})();
 </script>
