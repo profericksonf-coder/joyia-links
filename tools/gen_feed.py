@@ -117,7 +117,7 @@ for p in products:
         items.append(dict(
             id=f"{slug}-{oslug}" if multi else slug, group=slug if multi else "",
             title=title[:150], description=desc, link=link, image=imgs[0], extra_images=[i for i in imgs[1:] if i not in FEED_EXCLUDE_IMG][:10],
-            price=f"{float(o['price']):.2f}", availability="in_stock", cat_id=cat_id, cat_path=cat_path,
+            price=f"{float(o['price']):.2f}", availability="out_of_stock", cat_id=cat_id, cat_path=cat_path,
             material=p.get("material", "").split(",")[0].strip(), option=o["name"], multi=multi,
             detail=detail, stripe=o["url"], slug=slug))
     # ---------- landing page ----------
@@ -126,7 +126,7 @@ for p in products:
     thumbs = "".join(f'<a href="{esc(i)}" target="_blank" rel="noopener"><img src="{esc(i)}" alt="{esc(PAGE_ALT.get(i, p["name"] + " – photo " + str(n)))}" loading="lazy" width="120" height="120"></a>' for n, i in enumerate(imgs[1:] if slug in PAGE_ALL_THUMBS else imgs[1:9], 2))
     buys = "".join(
         f'<div class="row" id="{slugify(o["name"])}"><span class="price">{DOLLAR}{float(o["price"]):.2f} <small>{esc(o["name"])}</small></span>'
-        f'<a class="buy" href="{esc(o["url"])}" rel="noopener">Buy now – {DOLLAR}{float(o["price"]):.2f}</a></div>' for o in offers)
+        f'<span class="buy soldout" aria-disabled="true" style="background:#9a9a9a;cursor:not-allowed;pointer-events:none">Sold out</span></div>' for o in offers)
     node = json.loads(json.dumps(p))
     node["@id"] = page_url + "#product"; node["url"] = page_url
     node["image"] = imgs
@@ -245,7 +245,7 @@ def clean(s): return re.sub(r"[\t\r\n]+", " ", str(s))
 tsv = ["\t".join(cols)]
 for it in items:
     row = dict(id=it["id"], title=it["title"], description=it["description"], link=it["link"], image_link=it["image"],
-      additional_image_link=",".join(it["extra_images"]), availability="in stock", price=it["price"]+" USD", brand=BRAND, condition="new",
+      additional_image_link=",".join(it["extra_images"]), availability="out of stock", price=it["price"]+" USD", brand=BRAND, condition="new",
       google_product_category=it["cat_id"], identifier_exists="no", item_group_id=it["group"], material=it["material"],
       shipping="US::Standard:0.00 USD", min_handling_time=3, max_handling_time=5, adult="no")
     tsv.append("\t".join(clean(row[c]) for c in cols))
@@ -255,7 +255,7 @@ tsv_s = "\n".join(tsv) + "\n"
 oai = []
 for it in items:
     r = dict(item_id=it["id"], title=it["title"], description=it["description"], url=it["link"], brand=BRAND, seller_name=BRAND,
-      image_url=it["image"], price=it["price"] + " USD", availability="in_stock", target_countries=["US"], store_country="US",
+      image_url=it["image"], price=it["price"] + " USD", availability="out_of_stock", target_countries=["US"], store_country="US",
       condition="new", product_category=it["cat_path"], shipping_price="0.00 USD", accepts_returns=True, return_deadline_in_days=14,
       return_policy=BASE + "/policies.html", seller_url=BASE + "/", is_eligible_search=True)
     if it["material"]: r["material"] = it["material"]
