@@ -24,7 +24,7 @@
 <g:google_product_category>5990</g:google_product_category>
 <g:identifier_exists>no</g:identifier_exists>
 <g:item_group_id>stocking-holder</g:item_group_id>
-<g:material>PETG</g:material>
+<g:material>PLA</g:material>
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>0.00 USD</g:price></g:shipping>
 <g:min_handling_time>3</g:min_handling_time><g:max_handling_time>5</g:max_handling_time>
 <g:adult>no</g:adult>
@@ -51,7 +51,7 @@
 <g:google_product_category>5990</g:google_product_category>
 <g:identifier_exists>no</g:identifier_exists>
 <g:item_group_id>stocking-holder</g:item_group_id>
-<g:material>PETG</g:material>
+<g:material>PLA</g:material>
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>0.00 USD</g:price></g:shipping>
 <g:min_handling_time>3</g:min_handling_time><g:max_handling_time>5</g:max_handling_time>
 <g:adult>no</g:adult>
