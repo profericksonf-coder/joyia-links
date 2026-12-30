@@ -33,7 +33,6 @@ CAT = {  # slug -> (Google product category id, path)
  "he-lives-plaque": (97, "Religious & Ceremonial > Religious Items"),
  "he-lives-set": (97, "Religious & Ceremonial > Religious Items"),
  "mini-jesus": (97, "Religious & Ceremonial > Religious Items"),
- "mini-jesus-rocking-chair-set": (97, "Religious & Ceremonial > Religious Items"),
 }
 DEFAULT_CAT = (5609, "Home & Garden > Decor > Figurines")
 
@@ -42,24 +41,19 @@ FEED_EXCLUDE_IMG = {BASE + "/img/kit_elfo_1_v2.webp", BASE + "/img/g-38da70fd73.
 PRIMARY_IMG = {"elf-props-kit": "kit_elfo_2.webp"}  # first image is an AI illustration; this one is a real photo
 
 # descriptive alt text for product-page thumbnails (default: "<product name> – photo N")
-PAGE_ALT = {
-    BASE + "/img/mini-jesus-rocking-chair-heart-group.webp": "Mini Jesus figurines in rocking chairs making heart hands",
-    BASE + "/img/mini-jesus-rocking-chair-heart-hand.webp": "Mini Jesus in rocking chair held in hand to show size",
-}
+PAGE_ALT = {}
 # products whose landing page shows every gallery photo as a thumbnail (default caps at photos 2-9)
-PAGE_ALL_THUMBS = {"mini-jesus-rocking-chair-set"}
+PAGE_ALL_THUMBS = set()
 
 TITLE_OVERRIDE = {
  ("stocking-holder", "Single holder"): "Christmas Stocking Holder – Single (Santa, Snowman, Gingerbread or Tree)",
  ("stocking-holder", "Set of 4"): "Christmas Stocking Holder – Set of 4",
  ("nativity-faith-set", "Pick 2"): "Nativity and Faith Decor Set – Pick 2",
  ("nativity-faith-set", "Pick 3"): "Nativity and Faith Decor Set – Pick 3",
- ("mini-jesus", "Mini Jesus"): "Mini Jesus Figurine – 5 Models",
- ("mini-jesus", "Mini Jesus + rocking chair"): "Mini Jesus Figurine – 5 Models, with Rocking Chair",
 }
 
 # options kept on the product page but left out of feeds (already sold as a standalone product)
-FEED_SKIP = {("mini-jesus", "Mini Jesus + rocking chair")}  # = standalone mini-jesus-rocking-chair-set
+FEED_SKIP = set()
 
 # SEO (11/12/2026): product page titles and meta descriptions mention 3D printed + Forney, TX
 SEO_TITLE_SUFFIX = " | 3D Printed, Forney TX | Joyia Box 3D"
