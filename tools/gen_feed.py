@@ -30,7 +30,6 @@ CAT = {  # slug -> (Google product category id, path)
  "open-book-nativity-lamp": (6531, "Home & Garden > Decor > Seasonal & Holiday Decorations > Nativity Sets"),
  "christmas-angel-tea-light-holder": (2784, "Home & Garden > Decor > Home Fragrance Accessories > Candle Holders"),
  "christmas-house-tea-light-holder": (2784, "Home & Garden > Decor > Home Fragrance Accessories > Candle Holders"),
- "ribbed-tea-light-holder": (2784, "Home & Garden > Decor > Home Fragrance Accessories > Candle Holders"),
  "he-lives-plaque": (97, "Religious & Ceremonial > Religious Items"),
  "he-lives-set": (97, "Religious & Ceremonial > Religious Items"),
  "mini-jesus": (97, "Religious & Ceremonial > Religious Items"),
@@ -145,6 +144,7 @@ for p in products:
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>if(location.hostname==="joyia.onrender.com")location.replace("https://joyiabox3d.com"+location.pathname+location.search+location.hash);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(p["name"])}{SEO_TITLE_SUFFIX}</title>
 <meta name="description" content="{esc(seo_desc(p["name"], short, lowp))}">
